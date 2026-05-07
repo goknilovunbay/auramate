@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+build/
+.pnp
+.pnp.js
+
+# OS
+.DS_Store
+*.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Local data (do not push db to avoid large files if preferred, but maybe they want it?)
+# backend/data/auramate.db
+# Let's actually keep the db if they want it, but ignore raw large texts if necessary
+*.log
+backend/backend.log

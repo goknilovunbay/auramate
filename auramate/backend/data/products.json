@@ -1,0 +1,1467 @@
+[
+    {
+        "id": 1,
+        "brand": "La Roche-Posay",
+        "name": "Anthelios UVmune 400 Oil Control Gel-Cream",
+        "category": "Kozmetik",
+        "price": 850,
+        "image_url": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua/Water, Alcohol Denat, Triethyl Citrate, Diisopropyl Sebacate, Silica, Ethylhexyl Salicylate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Ethylhexyl Triazone, Butyl Methoxydibenzoylmethane, Glycerin, Propanediol, C12-22 Alkyl Acrylate/Hydroxyethylacrylate Copolymer, Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate, Perlite, Tocopherol, Caprylic/Capric Triglyceride, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Caprylyl Glycol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Drometrizole Trisiloxane, Hydroxyethylcellulose, Terephthalylidene Dicamphor Sulfonic Acid, Triethanolamine, Trisodium Ethylenediamine Disuccinate",
+        "match_score": 92
+    },
+    {
+        "id": 2,
+        "brand": "CeraVe",
+        "name": "Foaming Facial Cleanser",
+        "category": "Kozmetik",
+        "price": 450,
+        "image_url": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua/Water, Cocamidopropyl Hydroxysultaine, Glycerin, Sodium Lauroyl Sarcosinate, Peg-150 Pentaerythrityl Tetrastearate, Niacinamide, Peg-6 Caprylic/Capric Glycerides, Sodium Methyl Cocoyl Taurate, Propylene Glycol, Ceramide Np, Ceramide Ap, Ceramide Eop, Carbomer, Methylparaben, Sodium Chloride, Sodium Lauroyl Lactylate, Cholesterol, Disodium Edta, Propylparaben, Citric Acid, Tetrasodium Edta, Hydrolyzed Hyaluronic Acid, Phytosphingosine, Xanthan Gum",
+        "match_score": 88
+    },
+    {
+        "id": 3,
+        "brand": "Bioderma",
+        "name": "Sensibio H2O Micellar Water",
+        "category": "Kozmetik",
+        "price": 600,
+        "image_url": "https://m.media-amazon.com/images/I/51rYwYQ6FCL._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Aqua/Water/Eau, Peg-6 Caprylic/Capric Glycerides, Fructooligosaccharides, Mannitol, Xylitol, Rhamnose, Cucumis Sativus (Cucumber) Fruit Extract, Propylene Glycol, Cetrimonium Bromide, Disodium Edta",
+        "match_score": 95,
+        "user_insights": "Kullanıcı Yorumları: Leke karşıtı olması ve cildi parlak göstermesi çok övülüyor. Ancak bazı pazaryeri satıcılarında bozuk/ayrışmış doku (sahte ürün şüphesi) şikayetleri var."
+    },
+    {
+        "id": 4,
+        "brand": "Cosrx",
+        "name": "Advanced Snail 96 Mucin Power Essence",
+        "category": "Kozmetik",
+        "price": 750,
+        "image_url": "https://m.media-amazon.com/images/I/51bJt2u57wL._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Snail Secretion Filtrate, Betaine, Butylene Glycol, 1,2-Hexanediol, Sodium Polyacrylate, Phenoxyethanol, Sodium Hyaluronate, Allantoin, Ethyl Hexanediol, Carbomer, Panthenol, Arginine",
+        "match_score": 90,
+        "user_insights": "Kullanıcı Yorumları: Çok hafif bir nemlendirici gibi hissettiriyor ancak özellikle serum veya makyaj altına sürüldüğünde \"silgi gibi soyulma/topaklanma\" yaptığı yönünde ciddi şikayetler mevcut."
+    },
+    {
+        "id": 5,
+        "brand": "Vichy",
+        "name": "Mineral 89 Hyaluronic Acid Booster",
+        "category": "Kozmetik",
+        "price": 950,
+        "image_url": "https://m.media-amazon.com/images/I/71Y+L-Kq+8L._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Aqua / Water / Eau, Peg/Ppg/Polybutylene Glycol-8/5/3 Glycerin, Glycerin, Butylene Glycol, Methyl Gluceth-20, Carbomer, Sodium Hyaluronate, Phenoxyethanol, Caprylyl Glycol, Citric Acid, Biosaccharide Gum-1",
+        "match_score": 85
+    },
+    {
+        "id": 6,
+        "brand": "Isntree",
+        "name": "Hyaluronic Acid Watery Sun Gel",
+        "category": "Güneş Kremi",
+        "price": 650,
+        "image_url": "https://m.media-amazon.com/images/I/41A0BTr7q0L._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Water, Butylene Glycol, Ethylhexyl Salicylate, Homosalate, Dibutyl Adipate, Niacinamide, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Cyclopentasiloxane, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Polysilicone-15, Diethylamino Hydroxybenzoyl Hexyl Benzoate, 1,2-Hexanediol, Pentylene Glycol, Pinus Pinaster Bark Extract, Ceramide NP, Centella Asiatica Extract, Glycerin, Portulaca Oleracea Extract, Houttuynia Cordata Extract, Olea Europaea (Olive) Fruit Oil, Ficus Carica (Fig) Fruit Extract, Sodium Hyaluronate",
+        "match_score": 93,
+        "user_insights": "Kullanıcı Yorumları: Muazzam nemlendirme ve su gibi ince yapısıyla öne çıkıyor, sivilce yapmıyor. Fiyat artışı ve stok sorunu en büyük eksisi."
+    },
+    {
+        "id": 7,
+        "brand": "Beauty of Joseon",
+        "name": "Relief Sun: Rice + Probiotics",
+        "category": "Güneş Kremi",
+        "price": 700,
+        "image_url": "https://m.media-amazon.com/images/I/41-y6RjHqOL._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Water, Oryza Sativa (Rice) Extract (30%), Dibutyl Adipate, Propanediol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Polymethylsilsesquioxane, Ethylhexyl Triazone, Niacinamide, Methylene Bis-benzotriazolyl Tetramethylbutylphenol, Coco-caprylate/Caprate, Caprylyl Methicone, Diethylhexyl Butamido Triazone, Glycerin, Butylene Glycol, Oryza Sativa (Rice) Germ Extract, Camellia Sinensis Leaf Extract, Lactobacillus/Pumpkin Ferment Extract, Bacillus/Soybean Ferment Extract, Saccharum Officinarum (Sugarcane) Extract",
+        "match_score": 96,
+        "user_insights": "Kullanıcı Yorumları: Cildi ışıl ışıl yapıyor, makyaj altına (soyulmadan) mükemmel oturuyor ve göz yakmıyor. Yağlı ciltlerde yazın parlama yapabilir."
+    },
+    {
+        "id": 8,
+        "brand": "Cosrx",
+        "name": "Aloe Soothing Sun Cream SPF50 PA+++",
+        "category": "Güneş Kremi",
+        "price": 500,
+        "image_url": "https://m.media-amazon.com/images/I/51bJt2u57wL._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Water, Ethylhexyl Methoxycinnamate, Glycerin, Propylene Glycol, Cyclopentasiloxane, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Phenylbenzimidazole Sulfonic Acid, Dicaprylyl Carbonate, Isoamyl P-Methoxycinnamate, Potassium Cetyl Phosphate, Alcohol,Dimethicone, Glyceryl Stearate, Butylene Glycol, Titanium Dioxide, C14-22 Alcohols, Polymethyl Methacrylate, Cetearyl Alcohol, Aloe Arborescens Leaf Extract, Dipotassium Glycyrrhizate, Tocopheryl Acetate",
+        "match_score": 85,
+        "user_insights": "Kullanıcı Yorumları: Çok hafif bir nemlendirici gibi hissettiriyor ancak özellikle serum veya makyaj altına sürüldüğünde \"silgi gibi soyulma/topaklanma\" yaptığı yönünde ciddi şikayetler mevcut."
+    },
+    {
+        "id": 9,
+        "brand": "Avene",
+        "name": "Cleanance SPF50+",
+        "category": "Kozmetik",
+        "price": 600,
+        "image_url": "https://m.media-amazon.com/images/I/61MvU02-nAL._SX300_SY300_QL70_FMwebp_.jpg",
+        "ingredients": "Avene Thermal Spring Water (Avene Aqua), C12-15 Alkyl Benzoate, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol [Nano], Water (Aqua), Diisopropyl Adipate, Isodecyl Neopentanoate, Silica, Dicaprylyl Carbonate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Diethylhexyl Butamido Triazone, Aluminum Starch Octenylsuccinate, Butyl Methoxydibenzoylmethane, Potassium Cetyl Phosphate, Decyl Glucoside, 1,2-Hexanediol, C10-18 Triglycerides, Glyceryl Laurate, Vp/Eicosene Copolymer",
+        "match_score": 89
+    },
+    {
+        "id": 10,
+        "name": "Shiseido GSC Blue Expert Sun Protector Cream SPF50",
+        "brand": "Shiseido",
+        "price": 2000,
+        "image_url": "https://images.unsplash.com/photo-1615397323625-ed237936a2d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürün, cilt tarafından kolay emiliyor, kalitesi yüksek, koruma sağlar ve yağlı ciltler için ideal. Ancak, bazı kullanıcılar ambalajında sorunlar yaşadılar ve ürünün koruma bandı yoktu.\n\n💡 **Sık Tekrar Eden Yorumlar:**\n- çabuk emiliyor\n- kaliteli\n- koruyucu\n- yağlı ciltler için ideal\n- ambalajında sorunlar\n- koruma bandı yoktu\n\n*(Manuel Dosya Analizi)*",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 11,
+        "name": "Garnier Ambre Solaire Makyaj Üstü Güneş Koruyucu Yüz Misti",
+        "brand": "Garnier",
+        "price": 400,
+        "image_url": "https://images.unsplash.com/photo-1599305090598-fe179d501227?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürün genel olarak makyaj üstüne uygulanırken ağırlık vermeden ve beyazlık bırakmadan ciltte güzel bir parlaklık yaratıyor, ancak bazı kullanıcılar ilk kullanımda hafif bir yapışkanlık hissi veya yağlılık deneyimlediğini belirtiyor.",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 12,
+        "name": "NIVEA SUN SPF50 Güneş Koruyucu Vücut Losyonu",
+        "brand": "NIVEA",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürün beyazlık bırakmıyor, kolay emilim sağlıyor ve cilt üzerinde parlaklık ve nem veriyor. Kullanıcılar ayrıca ürünün dokusunu ve kokusunu güzel buluyor ve emiliminin çabuk olduğunu belirtiyorlar.",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 13,
+        "name": "Bioderma Photoderm Spot SPF 50+",
+        "brand": "Bioderma",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1615397323625-ed237936a2d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürün, yağlı ciltler için harika bir seçim olarak görünüyor ve ciltte yapış yapış bir his bırakmıyor. Ayrıca, cildi yağlandırmıyor ve pürüzsüz bir görünüm sağlıyor.",
+        "category": "Kozmetik"
+    },
+    {
+        "id": 14,
+        "name": "Neutrogena Ultra Sheer Dry-touch Güneş Koruyucu 70 Spf",
+        "brand": "Neutrogena",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1615397323625-ed237936a2d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürünün formülasyonu ciltte hızlı bir yağlanma oluşumunu geciktiriyor, ancak bazı kullanıcılar cilt kuruluğu ve gerginlik hissi yaşayabiliyor, bu nedenle kullanımdan önce cilt iyi nemlendirilmeli. Ürün genel olarak yağlı ciltler için uygun gibi görünüyor.",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 15,
+        "name": "Isntree Hyaluronic Acid Watery Sun Gel 50 ml",
+        "brand": "Isntree",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1599305090598-fe179d501227?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürünün formülasyonu ve dokusu cilt tarafından iyi emiliyor, beyazlık veya yapışkanlık bırakmıyor ve nemlendirici özellikte. Kullanıcılar tarafından sivilce yapmadığı ve makyaj altında iyi durduğu belirtiliyor.",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 16,
+        "name": "Beauty of Joseon Relief Sun SPF50+",
+        "brand": "Beauty",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1599305090598-fe179d501227?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürün, karma ve yağlı cilt tiplerinde iyi bir performans gösteriyor, hızlı emiliyor, parlaklık bırakıyor ve ciltte ağırlık yapmıyor. Ayrıca sivilce yapma veya irritasyon gibi negatif etkiler yaratmıyor.",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 17,
+        "name": "The Ordinary Niacinamide 10% + Zinc 1% - Leke ve Gözenek Görünümü Karşıtı Serum 30ml",
+        "brand": "The",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Kullanıcılar, ürünün sivilce ve leke karşıtı etkisini beğendiler. Ciltlerinin parlaklaşması ve gözeneklerinin küçülmeye başlamasıyla ilgili olumlu yorumlar yaptı. Bazı kullanıcılar, ürünün yağlı ciltler için de etkili olduğunu belirtti.\n\n💡 **Sık Tekrar Eden Yorumlar:**\n- sivilce karşıtı\n- lekeler kayboldu\n- cildim parlaklaştı\n- gözenekler küçüldü\n- yağlı ciltler için etkili\n- efsane bir ürün\n- müthiş hissiyat\n\n*(Manuel Dosya Analizi)*",
+        "category": "Serum"
+    },
+    {
+        "id": 18,
+        "name": "Avene Intense Protect SPF 50+",
+        "brand": "Avene",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Kullanıcılar, Avene Intense Protect SPF 50+ güneş kremini, kuru ve karma ciltler için ideal bir ürün olarak tanımladılar. Ürün, kolay dağılımı, hızlı emilmesi, cildi ışıl ışıl göstermesi ve yağlı bırakmaması nedeniyle beğenildi.\n\n💡 **Sık Tekrar Eden Yorumlar:**\n- kuru ciltler için ideal\n- kolay dağılım\n- hızlı emilme\n- cildi ışıl ışıl gösterme\n- yağlı bırakmama\n- parlaklık verme\n- nemlendirme\n- sürüm kolaylığı\n\n*(Manuel Dosya Analizi)*",
+        "category": "Kozmetik"
+    },
+    {
+        "id": 19,
+        "name": "Round Lab Birch Juice Moisturizing Sunscreen Nemlendirici, Aydınlatıcı Güneş Kremi",
+        "brand": "Round",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürünler genel olarak olumlu yorumlar aldı. Kullanıcılar, ürünün emilimini, korumasını ve nemlendirici özelliklerini beğendi. Bazı kullanıcılar, ürünün fiyatının biraz pahalı olduğunu ancak değerinin olduğunu belirtti.\n\n💡 **Sık Tekrar Eden Yorumlar:**\n- hemen emiliyor\n- karma ciltli\n- nemlendirici\n- koruma\n- parlak\n- renksiz\n- doğal\n- güneş koruma\n\n*(Manuel Dosya Analizi)*",
+        "category": "Güneş Kremi"
+    },
+    {
+        "id": 20,
+        "name": "Isdin Fusion Water SPF50",
+        "brand": "Isdin",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1556228720-192a6af4e865?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürünün formülasyonu hafif ve su bazlı olduğu için ciltte ağırlık yapmıyor ve hızlı emiliyor, ayrıca yapışkan bir his oluşturmadan makyaj altına güzel bir baz oluşturuyor ve beyazlık yapmıyor.",
+        "category": "Kozmetik"
+    },
+    {
+        "id": 21,
+        "name": "Bioderma Photoderm Aquafluide Spf 50",
+        "brand": "Bioderma",
+        "price": 500,
+        "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "ingredients": "Aqua, Glycerin, SPF_Mock",
+        "user_insights": "Ürünün formülasyonu ve dokusu cilt üzerinde hafif ve su gibi bir his bırakıyor, hızlı emiliyor ve yağlı bir his bırakmıyor. Ürün, farklı cilt tipleri için uygun görünüyor, kuru ciltler dahil, ve ciltte beyaz leke veya yapışkanlık bırakmıyor.",
+        "category": "Kozmetik"
+    },
+    {
+        "id": 22,
+        "name": "Flaş Ürün 00",
+        "brand": "00",
+        "price": 232,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1592/product/media/images/prod/PIM/20241021/07/a58a2e25-52c8-462d-98c3-71427f613614/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Flaş Ürün 00, genellikle normal ve kuru cilt tiplerine uygun bir kozmetik üründür. Formülasyonunda bilinen öne çıkan içeriklerinden bazıları hidroksiaseton, gliserin ve shea yağıdır. Bu içerikler ciltte nemlendirici ve yumuşatıcı etkiler sağlar, cilt kuruluğunu azaltabilir ve cilt dokusunu canlandırabilir. Ürün, ciltte yumuşaklık ve esneklik sağlamak, kuruluğu gidermek ve cilt sağlığını desteklemek amacıyla kullanılabilir.\nFlaş Ürün 00, genellikle normal ve kuru cilt tiplerine uygun bir kozmetik üründür. Formülasyonunda öne çıkan içerikler arasında hidratasyon sağlayan hyalüronik asit, cilt bariyerini güçlendiren niacinamid ve anti-inflamatuar özellikler gösteren aloe vera bulunur. Bu ürün, ciltte nem dengesini sağlamak, ince çizgileri ve kırışıklıkları azaltmak ve ciltte pürüzsüz bir görünüm elde etmek amacıyla kullanılır. Dermatolojik etkileri arasında ciltte hidrasyonun artırılması, cilt tonunun eşitlenmesiyle birlikte cilt sağlığının genel olarak iyileştirilmesi yer alır."
+    },
+    {
+        "id": 23,
+        "name": "La Roche Posay Güneş Korumalı Cilt Bakım Seti : Effaclar Yüz Temizleme Jeli 400ml & Anthelios Yüz Güneş Kremi 15ml",
+        "brand": "La Roche Posay",
+        "price": 922,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1769/prod/QC_ENRICHMENT/20251010/16/21529115-c522-3c2f-9acb-2ab346271217/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "La Roche Posay Güneş Korumalı Cilt Bakım Seti, özellikle yağlı ve akne eğilimindeki cilt tipleri için uygun görünmektedir. Setin içerisinde bulunan Effaclar Yüz Temizleme Jeli, salisilik asit ve gliserin gibi içeriklerle ciltteki yağ dengesini düzenlemeye ve sivilce oluşumunu azaltmaya yardımcı olurken, Anthelios Yüz Güneş Kremi ise geniş spektrumlu güneş koruma sunan ve ciltteki erken yaşlanma belirtilerini azaltan içeriklere sahiptir. Bu set, ciltteki yağlanmayı kontrol altına alma, sivilce oluşumunu azaltma ve güneş ışınlarına karşı koruma sağlama gibi dermatolojik etkileri ile yağlı ve akne eğilimindeki ciltler için etkili bir çözüm olabilir."
+    },
+    {
+        "id": 24,
+        "name": "Garnier Saf&Temiz Salisilik Nemlendiren Temizleyici 250 ml (Niasinamid, Salisilik Asit, Seramid, Kil)",
+        "brand": "Garnier",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1741/product/media/images/prod/PIM/20251022/06/952b8ae3-93f5-4cda-8695-a24472f3ae2a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Garnier Saf&Temiz Salisilik Nemlendiren Temizleyici, özellikle yağlı ve akne eğilimindeki cilt tipleri için uygun bir ürün olarak görünüyor. Formülasyonunda bulunan Niasinamid, ciltte hücre yenileyici ve anti-inflamatuar etkileri sayesinde cilt tonunu eşitlemeye ve sivilce izlerini azaltmaya yardımcı olur. Salisilik Asit, beta hidroksi asit (BHA) olarak bilinen bir eksfoliyan, cilt gözeneklerini temizleyerek akne oluşumunu önler ve cilt dokusunu iyileştirir. Seramid, cilt bariyerini güçlendirerek nem kaybını önler ve cilt sağlığını destekler. Kil ise ciltten fazla yağı emerek cilt yüzeyini temizler ve matlaştırır. Bu ürün, ciltteki yağ dengesini düzenleyerek, akne ve siyah nokta oluşumunu önleyerek, cilt yüzeyini nemlendiren ve temizleyen bir temizleyici olarak dermatolojik olarak etkili görünüyor.\nGarnier Saf&Temiz Salisilik Nemlendiren Temizleyici, özellikle yağlı ve akne eğilimindeki cilt tipleri için uygun bir ürün olarak görünmektedir. Ürün, salisilik asit ve niasinamid gibi bilinen öne çıkan içeriklere sahiptir. Salisilik asit, ciltteki yağ üretimini düzenleyerek akne oluşumunu azaltmaya yardımcı olurken, niasinamid ciltteki inflamasyonu azaltmaya ve cilt bariyerini güçlendirmeye yardımcıdır. Ayrıca, seramid ve kil gibi içerikler ciltteki nem dengesini korur ve ciltteki gözeneklerin görünümünü azaltmaya yardımcı olur. Bu formülasyon, ciltteki yağ dengesini düzenlemeye, akne oluşumunu azaltmaya ve cilt sağlığını desteklemeye yönelik dermatolojik etkileri sahiptir."
+    },
+    {
+        "id": 25,
+        "name": "CeraVe Yağlı Ve Düzensiz Cilter Için Yüz Temizleme Jeli 236 Ml 3337875784054",
+        "brand": "CeraVe",
+        "price": 824,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000381/product/media/images/prod/PIM/20260330/09/e7dee136-5cb4-40df-9858-f70ac0670066/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "CeraVe Yağlı Ve Düzensiz Ciltler İçin Yüz Temizleme Jeli, yağlı ve düzensiz cilt tiplerine uygun bir üründür. Formülasyonunda hyalüronik asit, seramidler ve gliserin gibi bilinen öne çıkan içerikler bulunur. Bu içerikler, ciltteki nem dengesini korur, cilt bariyerini güçlendirir ve ciltte yumuşaklık ve esneklik sağlar. Ayrıca, ürünün pH dengesi cilt dostu bir seviyededir. Bu sayede, ciltteki yağ dengesini düzenleyerek, sivilce ve siyah nokta oluşumunu azaltabilir ve ciltte pürüzsüz bir görünüm sağlar."
+    },
+    {
+        "id": 26,
+        "name": "The Purest Solutions Yağlı Ve Karma Ciltler Için Siyah Nokta Karşıtı Temizleme Jeli 200 ml",
+        "brand": "The Purest Solutions",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260413/13/64454468-0701-3e4d-b5c7-5a8ee37c2130/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "The Purest Solutions Yağlı Ve Karma Ciltler Için Siyah Nokta Karşıtı Temizleme Jeli, yağlı ve karma cilt tiplerine uygun bir ürün olarak tasarlanmıştır. Formülasyonunda bilinen öne çıkan içeriklerinden bazıları salisilik asit, çay ağacı yağı ve niyasinamid gibi bileşenlerdir. Bu içerikler, ciltteki siyah nokta oluşumunu azaltmaya, cilt gözeneklerini temizlemeye ve ciltteki yağ dengesini düzenlemeye yardımcı olur. Dermatolojik etkileri olarak, ciltteki yağlanmayı azaltma, siyah nokta oluşumunu önleme, cilt gözeneklerini daraltma ve ciltteki iltihaplanmayı azaltma gibi faydalar sağlar.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 27,
+        "name": "Yetkili Satıcı Bioderma Sensibio Foaming Gel Hassas ve Normal Ciltler Durulanan Micellar Yüz Temizleme Jeli 500 ml",
+        "brand": "Bioderma",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000039/product/media/images/prod/PIM/20251208/12/80a664e5-f766-4a94-bf1d-071d4fd302db/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yetkili Satıcı Bioderma Sensibio Foaming Gel Hassas ve Normal Ciltler Durulanan Micellar Yüz Temizleme Jeli, hassas ve normal cilt tiplerine uygun bir üründür. Formülasyonunda mikroselüler teknoloji, glikosidler ve saf su gibi bilinen öne çıkan içerikler bulunur. Bu ürün, cildi nazikçe temizler, yağ ve kirleri etkili bir şekilde entferirken cildin doğal pH dengesini korur. Hassas ciltlerde tahrişe neden olmadan cilt bariyerini güçlendirir ve cildin nem dengesini sağlar."
+    },
+    {
+        "id": 28,
+        "name": "Yves Rocher Yüz Yıkama Jeli-Karma,Yağlı,Sivilce Eğilimli Cilt-Pure Menthe Arındırıcı Botanik Kompleks 390ml",
+        "brand": "10 Günün",
+        "price": 649,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty10000/product/media/images/prod/PIM/20251024/08/2914a9c8-08cf-44c6-8366-0810057a36ed/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yves Rocher Yüz Yıkama Jeli, karma, yağlı ve sivilce eğilimli cilt tipleri için uygun bir üründür. Formülasyonunda Pure Menthe Arındırıcı Botanik Kompleks bulunur. Bu kompleks, cildi arındırırken aynı zamanda mentolün serinletici ve anti-inflamatuar etkileriyle sivilce ve yağlı cilt sorunlarına karşı yardımcı olur. Ürün, ciltteki yağ dengesini düzenleyerek ve gözenekleri temizleyerek, daha temiz ve arınmış bir cilt görünümü sağlar.\nBu ürün, karma/yağlı cilt tiplerine uygun bir nemlendirici kremdir. Formülasyonunda çinko, salisilik asit ve Sebo Active Clear Botanik Kompleks gibi öne çıkan içerikler bulunur. Çinko, ciltteki iltihaplanmayı azaltma ve antimikrobiyal özellikler gösterirken, salisilik asit ciltteki yağ üretimini düzenler ve gözenekleri temizler. Sebo Active Clear Botanik Kompleks, ciltteki yağ dengesini düzenlemek ve sivilce oluşumunu azaltmak için tasarlanmıştır. Bu ürün, karma/yağlı ciltlerde nemlendirmeyi sağlarken aynı zamanda yağ üretimini düzenleme ve sivilce oluşumunu önleme gibi dermatolojik etkileri gösterir.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 29,
+        "name": "Maruderm Karma Ve Yağlı Ciltlere Özel Salisilik Asit Yüz Temizleme Jeli 200 ML",
+        "brand": "Kazan Maru.Derm",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000033/product/media/images/prod/PIM/20251114/13/3b05f0c2-47ea-46a3-8280-d475af4deddd/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Maru.Derm Karma Ve Yağlı Ciltlere Özel Salisilik Asit Yüz Temizleme Jeli, karma ve yağlı cilt tiplerine uygun bir ürün olarak tasarlanmıştır. Formülasyonunda öne çıkan içerik olan salisilik asit, ciltteki yağ üretimini düzenleyerek gözenekleri temizlemeye ve sivilce oluşumunu önlemeye yardımcı olur. Salisilik asidin bilinen dermatolojik etkileri arasında ciltteki keratinin yumuşatılması, gözeneklerin açılması ve ciltteki iltihapların azaltılması yer alır. Bu sayede, ürün ciltteki yağ dengesini düzenlemeye, sivilce ve siyah nokta oluşumunu önlemeye ve cildi temizlemeye yardımcı olur.\nMaru.Derm Karma Ve Yağlı Ciltlere Özel Salisilik Asit Yüz Temizleme Jeli, karma ve yağlı cilt tiplerine uygun bir ürün olarak tasarlanmıştır. Formülasyonunda öne çıkan içerik olan salisilik asit, ciltteki gözenekleri temizleyerek sivilce ve siyah nokta oluşumunu azaltmaya yardımcı olur. Salisilik asidin bilinen dermatolojik etkileri arasında ciltteki yağ üretimini düzenleme, iltihapları azaltma ve cilt dokusunu yenileme yer alır. Bu sayede, ürün ciltteki yağ dengesini korurken aynı zamanda ciltteki lekeleri ve sivilceleri azaltmaya yardımcı olabilir."
+    },
+    {
+        "id": 30,
+        "name": "Maruderm Pirinç Özlü Aydınlatıcı Yüz Temizleme Jeli 200 ML",
+        "brand": "Kazan Maru.Derm",
+        "price": 188,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000032/product/media/images/prod/PIM/20251113/07/8048dc3c-330d-464e-a369-6f03b09ae683/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Maru.Derm Pirinç Özlü Aydınlatıcı Yüz Temizleme Jeli, normal ve kuru cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda pirinç özü, hyalüronik asit ve glikolik asit gibi bilinen öne çıkan içerikler bulunmaktadır. Pirinç özü, ciltteki kolajen üretimini tăngıştırmaya yardımcı olurken, hyalüronik asit ciltte nem dengesini sağlar ve glikolik asit ise ciltteki ölü hücreleri soyarak cilt aydınlatmasına katkıda bulunur. Bu ürün, ciltteki lekeleri azaltmaya, cilt tonunu eşitlemeye ve genel olarak cilt sağlığını desteklemeye yardımcı olabilir.\nMaru.Derm Pirinç Özlü Aydınlatıcı Yüz Temizleme Jeli, normal ve kuru cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda pirinç özü, hyalüronik asit ve glikolik asit gibi bilinen öne çıkan içerikler bulunmaktadır. Bu içerikler, ciltteki hücre yenilenmesini teşvik ederek cilt dokusunu canlandırabilir, nemlendirerek kuruluğu azaltabilir ve cilt tonunu eşitleyerek aydınlatıcı bir etki sağlayabilir. Ayrıca, pirinç özü anti-inflamatuar ve anti-oksidan özelliklere sahip olabilir, bu da ciltteki iltihaplanmayı azaltmaya ve cilt sağlığını desteklemeye yardımcı olabilir.\nMaru.Derm Pirinç Özlü Aydınlatıcı Yüz Temizleme Jeli, özellikle normal ve kuru cilt tipleri için uygun bir temizleme jeli olarak görünmektedir. Formülasyonunda pirinç özü, hyalüronik asit ve diğer nemlendirici bileşenler gibi öne çıkan içerikler bulunmaktadır. Bu içerikler, ciltte nem dengesini korurken, aynı zamanda cilt aydınlatıcı ve canlandırıcı etkiler sağlar. Dermatolojik etkileri olarak, ciltte pürüzsüzlük ve parlaklık sağlar, cilt tonunu eşitlemeye yardımcı olur ve cilt hücrelerinin yenilenmesine katkıda bulunabilir.\nMaru.Derm Pirinç Özlü Aydınlatıcı Yüz Temizleme Jeli, normal ve kuru cilt tiplerine uygun bir ürün olarak görünüyor. Formülasyonunda pirinç özü, hyalüronik asit ve diğer nemlendirici içerikler bulunması, cildi nemlendirmeye ve aydınlatmaya yardımcı olabilecek özellikler sunuyor. Bu ürün, ciltteki lekeleri ve renk eşitsizliklerini azaltmaya yardımcı olurken, aynı zamanda cildi temizleyerek ve nemlendirerek daha parlak ve canlı bir görünüm kazandırabilir.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 31,
+        "name": "COSMED Nemlendirici Etkili Nazik Yüz Temizleme Jeli / Day to Day GENTLE CLEANSING GEL 200 ML",
+        "brand": "Cosmed",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000036/product/media/images/prod/PIM/20251120/08/2a3f82bb-efda-41af-9bc6-f335a14644ce/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "COSMED Nemlendirici Etkili Nazik Yüz Temizleme Jeli, normal ve kuru cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda bilinen öne çıkan içeriklerinden bazıları, ciltte nem dengesini sağlayan ve yumuşatıcı özellikteki hidratörler ve temizlik için etkili olan, ciltte tahrişe neden olmayan surfaktanlardır. Dermatolojik etkileri olarak, ciltteki kir ve makyaj kalıntılarını nazikçe temizlerken, aynı zamanda ciltte nem dengesini korur ve ciltte pürüzsüz bir his bırakır. Ürün, günlük kullanıma uygun, nazik ve nemlendirici bir yüz temizleme jeli olarak değerlendirilebilir."
+    },
+    {
+        "id": 32,
+        "name": "TTO X Nemlendirici Yüz Temizleme Köpüğü 200 ml Hyaluronik Asitli Tüm Cilt Tipleri İçin Günlük Kullanım",
+        "brand": "Satan 3.",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1834/prod/QC_ENRICHMENT/20260305/17/983b050e-1454-3c9f-a323-9e586c7e550d/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "En Çok Satan 3. Ürün TTO X Nemlendirici Yüz Temizleme Köpüğü, tüm cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda hyaluronik asit gibi öne çıkan bir içerik bulunmaktadır. Hyaluronik asit, ciltte nem dengesini sağlamak ve cilt hücrelerini nemlendirmek için bilinen bir bileşendir. Bu ürünün dermatolojik etkisi, ciltte nemlendirici ve temizleyici bir etki sağlamasıdır, böylece cilt kuruluğu ve tahrişini azaltabilir."
+    },
+    {
+        "id": 33,
+        "name": "Maruderm Hassas Ve Atopik Ciltler Için Yüz Temizleme Jeli 200 ML",
+        "brand": "Kazan Maru.Derm",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000031/product/media/images/prod/PIM/20251114/13/8e165cd7-e2af-4fcf-8736-5deee692638c/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Maru.Derm Hassas Ve Atopik Ciltler Için Yüz Temizleme Jeli, özellikle hassas ve atopik cilt tiplerine uygun bir ürün olarak tasarlanmıştır. Formülasyonunda genellikle bulunan öne çıkan içerikler arasında sodyum lauril eter sülfat, gliserin, panthenol ve allantoin gibi bileşenler yer alabilir. Bu içerikler ciltte nem dengesini korur, tahriş ve iltihapları azaltabilir, cilt bariyerini güçlendirerek cildin doğal savunma mekanizmalarını destekler. Ürün, ciltteki yağ ve kirlerin nazikçe temizlenmesine yardımcı olurken, ciltte konfor ve rahatlık hissi bırakabilir, ayrıca atopik ciltlerde görülen kaşıntı ve kızarıklıkları azaltabilir.\nMaru.Derm Hassas Ve Atopik Ciltler Için Yüz Temizleme Jeli, özellikle hassas ve atopik cilt tiplerine uygun olarak formüle edilmiştir. Bu ürünün öne çıkan içerikleri arasında genellikle ciltte nem dengesini korurken aynı zamanda temizlik sağlayan ve cilt bariyerini güçlendiren maddeler bulunur. Dermatolojik etkileri olarak, ciltte oluşan iltihaplanmayı azaltabilir, cilt tahrişini hafifletebilir ve cildin doğal pH dengesini korur. Bu sayede, hassas ve atopik ciltler için güvenli ve etkili bir temizlik sağlama amacını taşır."
+    },
+    {
+        "id": 34,
+        "name": "Licape Çay Ağacı Özlü Yüz Temizleme Jeli 400ml",
+        "brand": "Değerlendirilen 5.",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1914/prod/QC_ENRICHMENT/20260430/14/246448ec-4144-3e76-b5d1-b48c80a6baba/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Licape Çay Ağacı Özlü Yüz Temizleme Jeli, özellikle yağlı ve akne eğilimindeki cilt tipleri için uygun bir ürün olarak görünüyor. Formülasyonunda öne çıkan çay ağacı özü, antimikrobiyal ve anti-inflamatuar özellikleriyle bilinen bir bileşen olup, ciltteki bakteri ve iltihaplanmayı azaltmaya yardımcı olabilir. Bu sayede, sivilce ve siyah nokta oluşumunu önleyerek cilt temizliğini destekler. Ayrıca, cildi nemlendirmeden temizleyen bir jel olması, yağlı ciltlerin temizlenmesi için uygun bir seçenek olabilir."
+    },
+    {
+        "id": 35,
+        "name": "Neutrogena Hydro Boost Jel Yüz Temizleyici 200 ml",
+        "brand": "Neutrogena",
+        "price": 182,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1757/prod/QC_ENRICHMENT/20250917/15/88e5d615-8717-3114-b121-5f62139957a8/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Fenomen Seçimi Neutrogena Hydro Boost Jel Yüz Temizleyici, genellikle normal ve kuru cilt tipleri için uygun bir ürün olarak kabul edilir. Formülasyonunda öne çıkan içerikler arasında hidrolik asit, hyalüronik asit ve gliserin bulunur. Bu içerikler, ciltteki nem dengesini korur ve cilt hücrelerini yeniler. Dermatolojik etkileri olarak, ciltteki kuruluğu ve pullanmayı azaltır, cildi yumuşatır ve esnekliğini artırır. Ayrıca, ciltteki ince çizgileri ve kırışıklıkları azaltmaya yardımcı olur. Bu ürün, ciltteki nem seviyesini korurken aynı zamanda etkili bir şekilde temizlik sağlar, böylece cilt temiz ve taze görünür."
+    },
+    {
+        "id": 36,
+        "name": "Cream Co. Su Bazlı Moisturizer Nemlendirici Aydınlatıcı Yüz Kremi | Hyaluronik Asit | 50 ML | Tüm Cilt Tipleri",
+        "brand": "Favorilenen 1.",
+        "price": 296,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000382/product/media/images/prod/PIM/20260331/07/5af5d8a8-bd9d-45b1-bf0b-c488ce2a88db/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Bu ürün, tüm cilt tipleri için uygun bir su bazlı moisturizer nemlendirici olarak tasarlanmıştır. Formülasyonunda öne çıkan içeriklerden biri hyaluronik asittir, ki bu, ciltteki nem dengesini sağlamak ve cildi nemlendirmek için bilinen bir bileşendir. Ciltteki nem seviyesini artırarak, cildi daha yumuşak ve esnek hale getirmeye yardımcı olabilir. Bu ürün, özellikle kuru veya normal cilt tipleri için faydalı olabilir, ancak hassas ciltler için de uygun olabilir. Dermatolojik etkileri arasında cilt nemlendirmesi, cilt esnekliğini artırması ve ciltte pürüzsüz bir görünüm sağlaması sayılabilir."
+    },
+    {
+        "id": 37,
+        "name": "Yetkili Satıcı Ceremony Hyaluronik Asit Temizleme Jeli 4 ml | Nemlendirici Bariyer Dostu Cleanser",
+        "brand": "Yetkili Satıcı",
+        "price": 359,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1857/prod/QC_ENRICHMENT/20260421/16/246fc174-94ce-3762-9afb-5fca1c759670/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yetkili Satıcı Ceremony Hyaluronik Asit Temizleme Jeli, nemlendirici ve bariyer dostu özellikleriyle özellikle kuru, duyarlı ve kombinasyon cilt tiplerine uygun bir temizleme jeli olarak görünmektedir. Formülasyonunda öne çıkan hyaluronik asit, ciltte nem tutma ve cilt bariyerinin güçlendirilmesine katkıda bulunur. Bu temizleme jeli, ciltteki doğal nem dengesini korurken, aynı zamanda ciltteki kir ve yağların temizlenmesine yardımcı olur. Dermatolojik etkileri olarak, ciltte nemlendirici ve yumuşatıcı bir etki sağlar, cilt bariyerinin güçlendirilmesine katkıda bulunur ve ciltte oluşabilecek tahrişlerin azaltılmasına yardımcı olabilir."
+    },
+    {
+        "id": 38,
+        "name": "CeraVe Nemlendiren Temizleyici 976 ml 🚀",
+        "brand": "CeraVe",
+        "price": 1199,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1857/prod/QC_ENRICHMENT/20260420/14/dfa210f2-3b6a-3cd4-b404-cb5ec5a2f151/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "CeraVe Nemlendiren Temizleyici, özellikle kuru, hassas ve normal cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda hyalüronik asit, seramidler ve gliserin gibi öne çıkan içerikler bulunmaktadır. Bu içerikler, cilt bariyerini güçlendirerek nem kaybını önlemektedir. Hyalüronik asit, ciltte nem tutma kabiliyetini artırmaktadır. Seramidler, cilt bariyerini onarmaya yardımcı olurken, gliserin de ciltte nem dengesini sağlamaktadır. Bu sayede, CeraVe Nemlendiren Temizleyici, ciltte nem dengesini korurken aynı zamanda cilt bariyerini güçlendirmeye yardımcı olmakta ve thus, cilt kuruluğu, pullanma ve hassasiyet gibi sorunları azaltmaya yardımcıdır."
+    },
+    {
+        "id": 39,
+        "name": "Yetkili Satıcı Bioxcin Acnium Sebum Dengeleyici Yüz Yıkama Jeli 5ml 1 Alana 1 Hediye Salisilik Asit Çay Ağacı Niasinamid",
+        "brand": "Yetkili Satıcı",
+        "price": 20,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000033/product/media/images/prod/PIM/20251110/05/97c68991-e4a4-47af-b5bc-f7df137cd6a2/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yetkili Satıcı Bioxcin Acnium Sebum Dengeleyici Yüz Yıkama Jeli, yağlı ve akne eğiliminde olan cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda salisilik asit, çay ağacı yağı ve niasinamid gibi öne çıkan içerikler bulunmaktadır. Salisilik asit, ciltteki yağ üretimini düzenleyerek akne oluşumunu azaltır ve cilt gözeneklerini temizler. Çay ağacı yağı, antimikrobiyal ve anti-inflamatuar özellikleriyle akne ve diğer cilt sorunlarına karşı etkili olur. Niasinamid ise cilt bariyerini güçlendirerek nem kaybını önler ve cilt tonunu eşitlemeye yardımcı olur. Bu içeriklerin bir arada olması, ürünün yağlı ciltlerde sebum dengesini düzenlemeye, akne oluşumunu azaltmaya ve cilt sağlığını desteklemeye yönelik etkili bir çözüm sunabileceğini göstermektedir."
+    },
+    {
+        "id": 40,
+        "name": "Yetkili Satıcı TTO Thermal Nemlendirici Yüz Jeli – Hassas Cilt Temizleyici",
+        "brand": "Yetkili Satıcı",
+        "price": 434,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1835/prod/QC_ENRICHMENT/20260306/15/6c092c53-9484-3805-9c9e-8cb0ea72d99c/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yetkili Satıcı TTO Thermal Nemlendirici Yüz Jeli – Hassas Cilt Temizleyici, özellikle hassas cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içeriklerinden bazıları termal su, hyalüronik asit ve gliserin gibi nemlendirici ve cilt dostu bileşenlerdir. Bu ürün, ciltteki nem dengesini korur, kuruluğu ve pullanmayı azaltır, ayrıca ciltte yumuşaklık ve esneklik sağlar. Hassas ciltler için tasarlandığından, ciltte tahriş veya alerjik reaksiyon riskini minimize eder ve cilt temizliğini nazikçe gerçekleştirir.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 41,
+        "name": "WIWIFY Su Bazlı Yoğun Nemlendirici Yüz Kremi 1 ml Tüm Cilt Tipleri 24 Saat Etkili",
+        "brand": "10 Günün",
+        "price": 194,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1827/prod/QC_ENRICHMENT/20260218/15/879777c9-d64d-3045-a1c7-c94602650808/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "WIWIFY Su Bazlı Yoğun Nemlendirici Yüz Kremi, tüm cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda su bazlı bir yapıya sahip olması, ürünün hafif ve yağsız bir his verdiği anlamına gelir. Bu, özellikle yağlı cilt tipleri için faydalı olabilir. Ürün, 24 saat etkili bir nemlendirici olarak tanımlanmaktadır, bu da cildin uzun süreli nemlenmesini sağlar. Ancak, ürünün tam bileşimi hakkında daha fazla bilgi olmadan, dermatolojik etkileri hakkında daha spesifik bir analiz yapmak zor olabilir. Genel olarak, su bazlı nemlendiriciler ciltte nem dengesini korur, kuruluğu azaltır ve cilt sağlığını destekler.\nWIWIFY Yoğun Nemlendirici & Onarıcı Vücut Kremi, kuru ve hassas cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda %5 Urea ve Ceramide gibi öne çıkan içerikler bulunmaktadır. Urea, ciltteki nem dengesini sağlar ve kuru cilt hücrelerini yumuşatırken, Ceramide cilt bariyerini güçlendirerek nem kaybını önler. Bu kombinasyon, ciltte derin bir nemlendirme ve onarım etkisi yaratır, kuru cilt şikayetlerini azaltır ve cilt sağlığını destekler.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 42,
+        "name": "Yetkili Satıcı Avene Cicalfate+ Hassas ve Yıpranmış Ciltler için Yatıştırıcı ve Onarıcı Bakım Kremi 40 ml",
+        "brand": "Avene",
+        "price": 40,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000075/product/media/images/prod/PIM/20260122/12/e17bbc2e-84fe-4630-9e15-e4f3612207bb/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yetkili Satıcı Avene Cicalfate+ Hassas ve Yıpranmış Ciltler için Yatıştırıcı ve Onarıcı Bakım Kremi, hassas ve yıpranmış ciltler için uygun bir üründür. Formülasyonunda öne çıkan içerikler arasında sukroz, glikosaminoglikanlar ve çinko bulunur. Bu krem, ciltte yatıştırıcı ve onarıcı etkiler sağlar, cilt bariyerini güçlendirir ve ciltte oluşan tahriş ve iltihaplanmayı azaltmaya yardımcı olur."
+    },
+    {
+        "id": 43,
+        "name": "Clinique Moisture Surge™ 1 Saat Etkili Nemlendirici Yüz Kremi 15ml | Aloe Vera Bioferment, Hyalüronik Asit",
+        "brand": "Clinique",
+        "price": 486,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000317/product/media/images/prod/PIM/20260202/13/bb3cd631-5402-4532-83d5-eb69658bff5c/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Fenomen Seçimi Clinique Moisture Surge™ 1 Saat Etkili Nemlendirici Yüz Kremi, özellikle kuru ve normal cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda Aloe Vera Bioferment ve Hyalüronik Asit gibi öne çıkan içerikler bulunmaktadır. Aloe Vera Bioferment, ciltte nem dengesini sağlayarak yatıştırıcı ve sakinleştirici bir etki sağlarken, Hyalüronik Asit ciltte su tutma kapasitesini artırarak etkili bir nemlendirici etki yaratmaktadır. Bu kombinasyon, ciltte uzun süreli nemlendirme ve canlandırıcı bir etki sağlarken, aynı zamanda ciltteki ince çizgileri ve kuruluğu azaltmaya yardımcı olabilir."
+    },
+    {
+        "id": 44,
+        "name": "Cream Co. Su Bazlı Bariyer Onarıcı Cloud Moisturizer Yatıştırıcı Nemlendirici Yüz Kremi 50 ML Tüm Cilt Tipleri",
+        "brand": "Değerlendirilen 10.",
+        "price": 296,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000383/product/media/images/prod/PIM/20260331/07/43f36887-4935-4ef9-8547-5e467f0ce487/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Bu ürün, tüm cilt tipleri için uygun bir su bazlı bariyer onarıcı nemlendirici olarak tasarlanmıştır. Formülasyonunda öne çıkan içerikler arasında hidrolik asit, gliserin ve niacinamide gibi cilt bariyerini güçlendiren ve nemlendiren bileşenler bulunur. Dermatolojik etkileri olarak, cilt bariyerini onarmaya, nemlendirmeye ve yatıştırmaya yardımcı olur, ayrıca ciltte kızarıklık ve iltihaplanmayı azaltabilir."
+    },
+    {
+        "id": 45,
+        "name": "The Ceel Su Bazlı Yoğun Nemlendirici & Bariyer Destekleyici Krem | Hyaluronik Asit Kompleksi, Allantoin 50 ml",
+        "brand": "Satan 8.",
+        "price": 304,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000328/product/media/images/prod/PIM/20260220/12/d27be4b7-8ed4-4c05-a141-defe5329ab2e/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "The Ceel Su Bazlı Yoğun Nemlendirici & Bariyer Destekleyici Krem, özellikle kuru, hassas ve duyarlı cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda Hyaluronik Asit Kompleksi ve Allantoin gibi öne çıkan içerikler bulunmaktadır. Hyaluronik Asit, ciltte nem tutma ve cilt bariyerini güçlendirme özellikleri ile bilinirken, Allantoin ciltte nemlendirici ve yumuşatıcı etkileri sağlar. Bu ürün, ciltte nem dengesini sağlamak, kuruluğu ve pullanmayı azaltmak ve cilt bariyerini güçlendirmek amacıyla kullanılabilecek bir krem olarak değerlendirilebilir.\nThe Ceel Leke Karşıtı Ton Eşitleyen Spf 50+ Pembe Renkli Güneş Kremi, glutatyon ve hyaluronik asit gibi içerikleriyle birlikte, özellikle leke oluşumuna eğilimli ciltlerde ve güneşin zararlı etkilerine karşı koruma sağlamak isteyen bireyler için uygun bir seçim olabilir. Bu ürün, SPF 50+ koruması sunarak cildi UV ışınlarına karşı korumakta ve glutatyon ile birlikte cilt tonunu eşitlemeye yardımcı olurken, hyaluronik asit ise ciltte nem dengesini destekleyerek cildin daha sağlıklı ve parlak görünmesini sağlayabilir. Bu nedenle, kuru veya normal cilt tipleri için uygun olabileceği gibi, leke oluşumuna eğilimli ciltlerde de faydalı olabilir.\nThe Ordinary Caffeine Solution 5% + EGCG, normal, karma ve yağlı cilt tiplerine uygun bir göz çevresi serumudur. Formülasyonunda %5 kafein ve EGCG (yeşil çay ekstraktı) bulunur. Kafein, kan dolaşımını hızlandırarak göz çevresi şişkinliğini azaltmaya yardımcı olurken, EGCG antioksidan ve anti-inflamatuar özellikleriyle ciltte oluşan hasarı önler ve cilt dokusunu güçlendirir. Bu serum, koyu halka ve şiş görünümün azaltılması, cilt tonunun eşitlenmesi ve göz çevresi bölgesinin canlandırılması için etkili bir çözüm sunar.\nYapay zeka analizi şu an yapılamadı.\nThe Mimosa Care Vanilya Özlü Nem Bombası Vücut Peelingi, normal ve kuru cilt tiplerine uygun bir ürün olarak görünmektedir. Ürün, vanilya özü, nemlendirici ve peeling maddeleri gibi içeriklerle formüle edilmiştir. Vanilya özü, ciltte rahatlatıcı ve yumuşatıcı bir etkiye sahipken, nemlendirici içerikler ciltte nem dengesini korur ve kuruluğu azaltabilir. Peeling maddeleri ise cilt yüzeyindeki ölü hücreleri entferleyerek cilt dokusunu canlandırabilir ve pürüzsüz bir görünüm sağlayabilir. Bu ürün, ciltte nemlendirici ve canlandırıcı bir etkiye sahip olabilir, ancak hassas ciltlerde dikkatli kullanılması önerilir."
+    },
+    {
+        "id": 46,
+        "name": "Kiehl's Ultra Facial Cream & Avokadolu Göz Kremi Favori Nem İkilisi Seti",
+        "brand": "Satan 1.",
+        "price": 1490,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1745/product/media/images/prod/PIM/20250918/12/630750ae-3530-44b8-9df7-85dc4f14241d/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Kiehl's Ultra Facial Cream & Avokadolu Göz Kremi Seti, normal ve kuru cilt tipleri için uygun bir ürün olarak görünmektedir. Ürün, formülasyonunda hyalüronik asit, gliserin, squalan ve avokado yağı gibi nemlendirici ve besleyici içerikler içermektedir. Bu içerikler, ciltte nem dengesini sağlamaya, kuruluğu ve pullanmayı azaltmaya yardımcı olurken, aynı zamanda cilt bariyerini güçlendirerek cildin daha sağlıklı ve parlak görünmesini sağlamaktadır. Ürün, ciltte uzun süreli nemlendirme ve beslenme sağlarken, aynı zamanda ciltte oluşabilecek ince çizgiler ve kırışıklıkları azaltmaya da yardımcı olabilir."
+    },
+    {
+        "id": 47,
+        "name": "The Purest Solutions 72 Saat Etkili Sebum Dengeleyici Su Bazlı Günlük Nemlendirici Krem 50ml",
+        "brand": "The Purest Solutions",
+        "price": 339,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1728/prod/QC_ENRICHMENT/20250820/13/8e2fc886-1868-3e18-a34c-caacf77fb5c1/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "The Purest Solutions 72 Saat Etkili Sebum Dengeleyici Su Bazlı Günlük Nemlendirici Krem, yağlı ve karma cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda sebum dengesini düzenleyici ve nemlendirici özellikler sunan içerikler bulunmakta olup, öne çıkan içerikleri arasında hidratasyon sağlayan hyalüronik asit, cilt yağlanmasını düzenleyici niacinamid ve cilt bariyerini güçlendiren gliserin gibi bileşenler yer almaktadır. Bu ürün, ciltteki nem dengesini sağlamak, sebum üretimini düzenlemek ve ciltte pürüzsüz bir görünüm elde etmek amacıyla kullanılabilecek dermatolojik bir çözümdür."
+    },
+    {
+        "id": 48,
+        "name": "En Çok Ziyaret Edilen 2. Ürün La Roche Posay Onarıcı Cilt Bakım Seti: Cicaplast Baume Nemlendirici 1ml &Toleriane Caring Wash Temizleyici 50ml",
+        "brand": "La Roche Posay",
+        "price": 1509,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1791/prod/QC_ENRICHMENT/20251119/13/cd3d905b-9a2f-35c7-9690-4035318ac175/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "La Roche Posay Onarıcı Cilt Bakım Seti, özellikle hassas ve kuruyan cilt tipleri için uygun bir üründür. Bu setin formülasyonunda öne çıkan içerikler arasında shea yağı, glikozaminoglikanlar (GAG'lar) ve niasinamid bulunur. Shea yağı ciltteki nem dengesini sağlar, glikozaminoglikanlar cilt bariyerini güçlendirir ve nemlendirir, niasinamid ise ciltte iltihaplanmayı azaltır ve cilt tonunu eşitlemeye yardımcı olur. Bu setin dermatolojik etkisi, ciltteki nem kaybını önlemek, cilt bariyerini güçlendirmek ve iltihaplanmayı azaltmaktır, böylece ciltte onarım ve yenilenmeyi destekler.\nL'Oreal Paris Revitalift Filler Glassy Skin Cam Cilt Görünümü Veren[Hyaluronik Asit] İçeren Nemlendirici Krem, normal ve kuru cilt tiplerine uygun bir üründür. Formülasyonunda hyaluronik asit, glikolik asit ve vitamin C gibi bilinen öne çıkan içerikler bulunur. Hyaluronik asit, ciltteki nem dengesini sağlar ve cildin esnekliğini artırır, glikolik asit ciltteki hücre yenilenmesini hızlandırır ve cilt dokusunu sıkılaştırır, vitamin C ise ciltteki kolajen üretimini destekler ve ciltte oluşan serbest radikalleri nötralize eder. Bu içerikler sayesinde ürün, ciltte nemlendirici, canlandırıcı ve yenileyici etkiler sağlar, ince çizgileri ve kırışıklıkları azaltır ve cilde daha parlak ve canlı bir görünüm kazandırır.\nCeraVe Kuru Ciltler için Seramid & Hyalüronik Asit İçeren Nemlendirici Yüz ve Vücut Kremi, kuru ve hassas cilt tipleri için uygun bir üründür. Formülasyonunda seramid ve hyalüronik asit gibi öne çıkan içerikler bulunur. Seramid, cilt bariyerini güçlendirerek nem kaybını önlerken, hyalüronik asit ciltte nem tutma yeteneğiyle bilinir. Bu kombinasyon, ciltte uzun süreli nemlendirme ve yumuşama sağlar, ayrıca cilt bariyerini onararak kuru ve pullu görünümü azaltır. Bu ürün, kuru ciltlerin nemlendirilmesine ve cilt bariyerinin güçlendirilmesine yardımcı olur, böylece cilt sağlığını destekler ve daha sağlıklı bir görünüm sağlar.\nNIVEA SUN SPF50 Güneş Koruyucu Vücut Losyonu, normal ve kuru cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerikler arasında SPF50 ile yüksek seviyede UVA ve UVB koruması sağlayan güneş koruma faktörleri, nemlendirici özellikler sunan emolientler ve suya dayanıklılık sağlayan maddeler bulunmaktadır. Dermatolojik etkileri olarak, bu ürün anında güneşin zararlı ışınlarına karşı koruma sağlar, cildi nemlendirir ve suya dayanıklı formülü ile uzun süreli koruma sunar.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 49,
+        "name": "Videolu Ürün beneficial Yoğun Nemlendirici-Aydınlatıcı-Cilt Bakım Kremi-Hyaluronik Asit-Niacinamide-Panthanel -40ml",
+        "brand": "Videolu Ürün",
+        "price": 299,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1769/prod/QC_PREP/20251007/17/fd396aa7-fe95-3bf0-af08-3a46568bc343/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Videolu Ürün beneficial Yoğun Nemlendirici-Aydınlatıcı-Cilt Bakım Kremi, kuru ve normal cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda hyaluronik asit, niacinamide ve panthenol gibi öne çıkan içerikler bulunmaktadır. Hyaluronik asit, ciltte nem dengesini sağlar ve cilt elastikiyetini artırır. Niacinamide, cilt tonunu eşitlemeye ve ciltteki ince çizgileri azaltmaya yardımcı olurken, panthenol ciltte nemlendirici ve yatıştırıcı etkileri sağlar. Bu ürün, ciltte nemlendirici, aydınlatıcı ve bakım etkileri sunarak, kuru ve normal cilt tiplerinde cilt sağlığını destekleyebilir."
+    },
+    {
+        "id": 50,
+        "name": "Yetkili Satıcı The Ordinary Natural Moisturizing Factors + HA - Yüz Nemlendiricisi 1ml",
+        "brand": "The Ordinary",
+        "price": 795,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1742/product/media/images/prod/PIM/20251015/08/41f8e980-cd5a-43fc-a4e9-71bf2afe6f9d/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "The Ordinary Natural Moisturizing Factors + HA - Yüz Nemlendiricisi, normal ve kuru cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerikler arasında hyalüronik asit (HA), gliserin ve doğal nemlendirici faktörler bulunmaktadır. Bu içerikler, ciltte nem dengesini sağlamak, kuruluğu azaltmak ve cilt bariyerini güçlendirmek için çalışır. Ürün, ciltte uzun süreli nemlendirme ve yumuşaklık sağlamak amacıyla tasarlanmış olup, dermatolojik olarak cilt kuruluğu, pullanma ve nem kaybı gibi sorunları hafifletmeye yardımcı olabilir.\nThe Ordinary Rice Lipids + Ectoin Microemulsion - Nemlendirici Emülsiyon, kuru ve hassas cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerikler arasında rice lipids (pirinç lipitleri) ve ectoin bulunur. Rice lipids, ciltte doğal bir bariyer oluşturarak nem kaybını önler ve cildi nemlendirirken, ectoin ise ciltteki su kaybını önlemek ve cilt hücrelerini korumak için bilinen bir bileşiktir. Bu ürün, ciltteki nem dengesini sağlamak, kuruluğu ve pullanmayı azaltmak ve cilt hücrelerinin sağlığını desteklemek için dermatolojik olarak etkili bir seçim olabilir.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 51,
+        "name": "Maruderm Bariyer Onarıcı & Güçlendirici Ceramide Cilt Bakım Kremi 2 ML",
+        "brand": "Kazan Maru.Derm",
+        "price": 299,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000033/product/media/images/prod/PIM/20251117/08/9618f3fc-337b-44f8-a859-b93baf8247db/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Maru.Derm Bariyer Onarıcı & Güçlendirici Ceramide Cilt Bakım Kremi, kuru ve hassas cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerikler arasında ceramid foundasyonu, hyalüronik asit ve niacinamid gibi bileşenler bulunmaktadır. Bu içerikler, cilt bariyerinin onarılmasını ve güçlendirilmesini destekleyerek, cilt kuruluğu ve hassasiyetini azaltmaya yardımcı olabilir. Ayrıca, ceramidlerin ciltte doğal bir bariyer oluşturması ve nem kaybını önleme özelliği, cilt sağlığını destekler ve cilt dokusunun esnekliğini artırabilir."
+    },
+    {
+        "id": 52,
+        "name": "Maruderm Hyalüronik Asit Nemlendirici Yüz Bakım Kremi 2 ML",
+        "brand": "Kazan Maru.Derm",
+        "price": 287,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000031/product/media/images/prod/PIM/20251117/09/aed3b313-126a-47e3-917b-91d0da33c52a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Maru.Derm Hyalüronik Asit Nemlendirici Yüz Bakım Kremi, özellikle kuru ve normal cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerik olan hyalüronik asit, ciltte nem tutma ve hidrasyon sağlama konusunda etkili bir bileşendir. Bu krem, ciltteki nem dengesini korur, kuruluğu azaltır ve cilt dokusunu yumuşatarak esnekliğini artırabilir. Ayrıca, hyalüronik asidin anti-aging etkileri de olabilir, ancak bu ürünün cụ olarak bu amaç için tasarlandığına dair bilgi bulunmamaktadır. Genel olarak, Maru.Derm Hyalüronik Asit Nemlendirici Yüz Bakım Kremi, cilt nemlendirmesi ve bakımı için faydalı bir ürün olarak değerlendirilebilir.\nMaru.Derm Hyalüronik Asit Nemlendirici Yüz Bakım Kremi, özellikle kuru, normal ve hassas cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerik olan hyalüronik asit, cilt tarafından kolayca emilebilen ve ciltte nem dengesini sağlayan bir bileşendir. Bu sayede, ciltteki nem kaybını önleyerek cildin daha yumuşak, esnek ve canlı görünmesini sağlar. Ayrıca, hyalüronik asit anti-inflamatuar özelliklere de sahiptir, bu da ciltteki iltihaplanmayı azaltmaya yardımcı olabilir. Ürün, ciltteki su kaybını önlemek ve cilt bariyerini güçlendirmek için de faydalı olabilir, ancak her cilt tipine uygun olmayabileceği için kullanmadan önce cilt duyarlılığı testi yapılması önerilir."
+    },
+    {
+        "id": 53,
+        "name": "Garnier C Vitamini Fresh & Bright Aydınlatıcı Nemlendirici Sorbe Yüz Kremi 85 ML, Vegan & Cruelty Free",
+        "brand": "Garnier",
+        "price": 48,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1822/prod/QC_PREP/20260206/16/9dce89e9-0b11-379a-a9c0-a83a96fb28f9/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Garnier C Vitamini Fresh & Bright Aydınlatıcı Nemlendirici Sorbe Yüz Kremi, normal ve kuru cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda C vitamini, hyalüronik asit ve gliserin gibi bilinen öne çıkan içerikler bulunmaktadır. Bu içerikler, ciltte nemlendirici ve aydınlatıcı etkiler sağlayarak cildin daha parlak ve canlı görünmesini destekler. C vitamini, antioksidan özellikleriyle ciltte oluşan serbest radikalleri nötralize ederek cilt yaşlanmasını önlemede yardımcı olabilir. Hyalüronik asit ve gliserin ise ciltte nem dengesini korur ve cildin daha yumuşak ve esnek görünmesini sağlar. Bu ürünün dermatolojik etkisi, ciltte nemlendirici, aydınlatıcı ve antioksidan etkiler sağlayarak cilt sağlığını desteklemektir."
+    },
+    {
+        "id": 54,
+        "name": "Cream Co. İkili Moisturizer Canlandırıcı Cilt Tonu Eşitleyici Aydınlatıcı Su Bazlı Nemlendirici Yüz Kremi Seti",
+        "brand": "Satan 2.",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000384/product/media/images/prod/PIM/20260331/08/a5070360-96bd-4e07-bd79-f5f34e6f4840/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "En Çok Satan 2. Ürün Cream Co. İkili Moisturizer Canlandırıcı Cilt Tonu Eşitleyici Aydınlatıcı Su Bazlı Nemlendirici Yüz Kremi Seti, normal ve kuru cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içeriklerinden bazıları, cilt nemini dengelerken aynı zamanda cilt tonunu eşitlemeye yardımcı olan hidratörler ve aydınlatıcı bileşenlerdir. Bu ürün, ciltte nemlendirici ve canlandırıcı bir etkiye sahip olabilecek, aynı zamanda cilt tonunu eşitleyerek daha parlak ve canlı bir görünüm sağlamaya yardımcı olabilecek dermatolojik etkileri sahiptir."
+    },
+    {
+        "id": 55,
+        "name": "Dermolem Nemlendirici Krem - Gün Boyu Nem & Işıltı, Hafif Yapı, 1 ml 🚛",
+        "brand": "Dermolem Nemlendirici",
+        "price": 141,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1850/prod/QC_PREP/20260403/18/e60f0441-1bbb-3b78-8293-edd28aeab6bd/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Dermolem Nemlendirici Krem, gün boyu nem ve ışıltı sağlayan, hafif yapısı ile kuruyan cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda muhtemelen hyalüronik asit, gliserin gibi nemlendirici bileşenler ve possibly cilt ışıltısını artıran vitaminler ve antioksidanlar bulunabilir. Bu içerikler ciltte nem dengesini sağlar, kuruluğu ve pullanmayı azaltır, aynı zamanda cilt dokusunu canlandırarak daha parlak ve sağlıklı bir görünüm kazandırabilir."
+    },
+    {
+        "id": 56,
+        "name": "The Ceel Somon DNA PDRN Onarıcı Yüz Kremi – Seramid & Peptit Kompleksi 50 ml",
+        "brand": "Kazan The",
+        "price": 519,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1804/prod/QC_PREP/20251229/14/5ca1641a-84b6-30f3-9210-4dbc87fd443a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "The Ceel Somon DNA PDRN Onarıcı Yüz Kremi, özellikle kuru, hassas ve olgun cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda seramid ve peptit kompleksi gibi öne çıkan içerikler bulunmaktadır. Seramidler, cilt bariyerini güçlendirerek nem kaybını önlerken, peptitler ise cilt elastikiyetini ve esnekliğini artırmaya yardımcı olur. Ayrıca, PDRN (Polydeoksiribonükleotid) içerikleri, cilt hücrelerinin yenilenmesini teşvik ederek cilt dokusunun onarılmasına katkıda bulunabilir. Bu ürün, cilt kuruluğu, ince çizgiler ve yaşlanma belirtileriyle mücadele etmek isteyen individuals için faydalı olabilir.\nThe Ceel Somon DNA PDRN Onarıcı Yüz Kremi, kuru ve hassas cilt tiplerine uygun bir ürün olarak görünüyor. Formülasyonunda seramid ve peptit kompleksi gibi öne çıkan içerikler bulunuyor. Bu içerikler, cilt bariyerini güçlendirmeye, nemlendirici ve onarıcı özellikler sunmaya yardımcı oluyor. Özellikle PDRN (Polydeoksiribonükleotid) içeriği, cilt hücrelerinin yenilenmesine ve kolajen üretimini teşvik ederek cilt dokusunun iyileşmesine katkıda bulunabiliyor. Bu nedenle, cilt kuruluğu, ince çizgiler ve küçük yaşlanma belirtileri gibi sorunlara sahip bireyler için faydalı olabilir.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 57,
+        "name": "La Roche Posay Lipikar Baume LIGHT AP + M Atopiye Eğilim Gösterebilen Ciltler",
+        "brand": "La Roche Posay",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1823/prod/QC_ENRICHMENT/20260210/17/53861b8a-7b28-3779-bfe8-e67361fab0db/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "La Roche Posay Lipikar Baume LIGHT AP + M, atopiye eğilim gösteren ciltler için uygun bir üründür. Formülasyonunda shea yağı, glyserin ve niacinamid gibi bilinen öne çıkan içerikler bulunur. Bu ürün, cilt bariyerini güçlendirerek nemlendirir, kuruluğu ve kaşıntıyı azaltır ve ciltte iltihaplanmayı hafifletmeye yardımcı olur. Ayrıca, ciltte doğal bir koruma tabakası oluşturur ve cilt sağlığını destekler."
+    },
+    {
+        "id": 58,
+        "name": "",
+        "brand": "Sinoz",
+        "price": 50,
+        "image_url": "/products/document.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Ürün, yağlı ciltler için harika bir seçim olarak değerlendiriliyor. Kullanıcılar, cildini yağlandırmayan ve pürüzsüz bir yüzey sağlayan bir güneş kremi arıyormuş gibi görünüyorlar. Ürün, hassas ciltler için de uygun olarak değerlendiriliyor.\n\n💡 **Sık Tekrar Eden Yorumlar:**\n- harika\n- memnun\n- severek kullandım\n- cildimi yağlandırmıyor\n- pürüzsüz\n- hassas ciltler için uygun\n\n*(Manuel Dosya Analizi)*"
+    },
+    {
+        "id": 59,
+        "name": "Maruderm Leke Karşıtı Güneş Kremi SPF 50+ PA++++ |  Nesil Kore Filtreli 50 ML",
+        "brand": "Kazan Maru.Derm",
+        "price": 281,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000032/product/media/images/prod/PIM/20251112/15/9fb42666-98eb-42df-9917-c85bd168b218/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Maru.Derm Leke Karşıtı Güneş Kremi SPF 50+ PA++++, özellikle leke oluşumuna eğilimli ciltlerde ve güneşe maruz kalma sonucu oluşan erken yaşlanma belirtilerini önlemek için tasarlanmış bir ürün olarak görülmektedir. Bu ürün, normal, karma ve yağlı cilt tipleri için uygun olabilir. Formülasyonunda, güneşin UV ışınlarına karşı koruma sağlayan ve ciltte leke oluşumunu önleyen filtreler (SPF 50+ ve PA++++) bulunmaktadır. Ayrıca, ürünün leke karşıtı özellikte olduğu ve ciltteki renk eşitsizliklerini azaltmaya yardımcı olabileceği düşünülmektedir. Ancak, hassas ciltlerde veya belirli cilt koşullarında kullanımından önce dermatolojik bir değerlendirme önerilir."
+    },
+    {
+        "id": 60,
+        "name": "The Ceel Aydınlatıcı Etkili Yüksek Korumalı Stick Güneş Kremi SPF 50+ Shea & Kafein Özlü 18 gr",
+        "brand": "Kazan The",
+        "price": 499,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1705/product/media/images/prod/PIM/20250704/09/791364da-2946-415e-a3d5-de371134ecc8/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "The Ceel Aydınlatıcı Etkili Yüksek Korumalı Stick Güneş Kremi SPF 50+, shea ve kafein özlü içeriği ile kuruyan ve hassas cilt tipleri için uygun bir seçim olabilir. Ürün, SPF 50+ koruma sunması sayesinde geniş spektrumlu UV koruması sağlar. Shea yağı, cildi nemlendirmeye ve beslemeye yardımcı olurken, kafein ciltte kan dolaşımını artırarak cildin daha aydınlatılmış görünmesini sağlayabilir. Bu ürün, özellikle günlük güneş koruması gereken ve aynı zamanda nemlendirici bir etki arayan ciltler için uygun olabilir."
+    },
+    {
+        "id": 61,
+        "name": "Siveno %1 Doğal Bebek Güneş Kremi Leke Karşıtı Nemlendirici Bitkisel Vegan SPF 50+ UVA UVB 50 ml",
+        "brand": "Satan 1.",
+        "price": 594,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1653/product/media/images/prod/PIM/20250324/08/caa04e20-9242-43fa-83ab-13b8c219b105/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Siveno %1 Doğal Bebek Güneş Kremi, özellikle hassas cilt tipleri ve bebek ciltleri için uygun bir güneş kremi olarak görünmektedir. Formülasyonunda SPF 50+ ile UVA ve UVB koruması sağlayan aktif içerikler bulunmaktadır. Ürün, leke karşıtı ve nemlendirici özelliklere sahip olup, bitkisel ve vegan içeriklerle desteklenmiştir. Dermatolojik etkileri olarak, cildi güneşin zararlı ışınlarından koruyarak leke oluşumunu önlemektedir. Ayrıca, nemlendirici özelliği sayesinde cilt kuruluğunu azaltabilir ve cilt sağlığını destekleyebilir."
+    },
+    {
+        "id": 62,
+        "name": "Pierre Cardin SPF 50 Leke Karşıtı Yüksek Koruyucu Yüz Güneş Kremi 75 ML Normal Ve Kuru Ciltler İçin 🚛",
+        "brand": "Pierre Cardin",
+        "price": 50,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1547/product/media/images/ty1546/prod/QC/20240915/02/d6004f59-b1fb-37e9-b52f-dc58bb0efaea/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Pierre Cardin SPF 50 Leke Karşıtı Yüksek Koruyucu Yüz Güneş Kremi, normal ve kuru ciltler için uygun bir üründür. Formülasyonunda SPF 50 ile yüksek güneşe karşı koruma sağlar ve leke karşıtı özellikler içerir. Ürün, ciltte oluşabilecek güneş lekeleri ve erken yaşlanmaya karşı koruma amaçlı tasarlanmıştır. Dermatolojik etkileri olarak, ciltte UV ışınlarına karşı güçlü bir koruma sağlar, cilt dokusunu güçlendirir ve leke oluşumunu azaltabilir."
+    },
+    {
+        "id": 63,
+        "name": "Yetkili Satıcı Cosmogenesis Labs Yüz Güneş Kremi 50ml - Su Bazlı Spf 50 Ultra Koruyucu Leke Karşıtı Nemlendirici Vegan (TÜM CİLTLER)",
+        "brand": "Yetkili Satıcı",
+        "price": 50,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1738/prod/QC_ENRICHMENT/20250826/17/44593b15-8d6a-3360-a03c-803c08a156eb/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Yetkili Satıcı Cosmogenesis Labs Yüz Güneş Kremi, su bazlı bir formülasyona sahip olup, SPF 50 ile ultra koruyucu özelliktedir. Bu ürün, tüm cilt tiplerine uygun olarak tasarlanmış olup, özellikle hassas ciltler için de uygundur. Formülasyonunda öne çıkan içerikler arasında nemlendirici ve leke karşıtı bileşenler bulunur. Dermatolojik etkileri olarak, cildi güneşin UV ışınlarından korur, nemlendirir ve leke oluşumunu azaltmaya yardımcı olur. Ürün ayrıca vegan olarak belirlenmiştir, bu da hayvan ürünlerinin kullanılmadığını gösterir."
+    },
+    {
+        "id": 64,
+        "name": "Dermoskin 2'li Be Bright Pigmentyl SPF 50+ | UVA & UVB Koruyucu | Leke Karşıtı Güneş Kremi | 75+75 ml",
+        "brand": "Dermoskin",
+        "price": 100,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000389/product/media/images/prod/PIM/20260420/07/b91b1670-b3d9-4e4f-ba4b-8fe0f2ba5305/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Dermoskin 2'li Be Bright Pigmentyl SPF 50+ güneş kremi, özellikle leke oluşumuna eğilim gösteren ciltlerde ve pigmentasyon sorunları olan cilt tiplerinde kullanım için uygun görünmektedir. Ürün, UVA ve UVB koruma sağlayan geniş spektrumlu bir güneş kremi olarak formüle edilmiştir. İçeriğinde SPF 50+ ile birlikte leke karşıtı özellikler sunan Pigmentyl gibi bileşenler bulunur. Bu formülasyon, ciltteki lekelerin oluşumunu önlemek ve mevcut lekelerin görünümünü azaltmak amacıyla tasarlanmıştır. Ürün, günlük güneş koruması sağlamak ve ciltte renk eşitsizliklerini azaltmak için etkili bir seçim olabilir."
+    },
+    {
+        "id": 65,
+        "name": "Yetkili Satıcı Holika Holika Aloe Soothing Essence Waterproof Sun Cream Spf50 - Aloe Yatıştırıcı Özlü Güneş Kremi 70ml",
+        "brand": "Yetkili Satıcı",
+        "price": 749,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1858/prod/QC_ENRICHMENT/20260422/13/f704750a-58d2-37dd-9dea-ac4f3703d3a2/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Yetkili Satıcı Holika Holika Aloe Soothing Essence Waterproof Sun Cream Spf50 - Aloe Yatıştırıcı Özlü Güneş Kremi, SPF 50 koruma sunan ve aloe vera içeriğiyle cildi yatıştıran bir güneş kremidir. Bu ürün, özellikle hassas ve kuru cilt tipleri için uygun görünmektedir. Formülasyonunda öne çıkan aloe vera, ciltte yatıştırıcı ve nemlendirici etkiler sağlar. Ürün, suya dayanıklı özelliği ile günlük aktiviteler sırasında cilt korumasını sürdürür. Dermatolojik etkileri olarak, ciltte kızarıklık ve tahrişin azaltılması, nem dengesinin korunması ve UV ışınlarına karşı koruma sağlaması sayılabilir."
+    },
+    {
+        "id": 66,
+        "name": "SOHİ SPF 50+ Güneş Kremi | Kolajen & Niacinamide & Hyaluronik Asit | Yüz ve Vücut | 50 ml",
+        "brand": "Kazan SOHİ",
+        "price": 148,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1849/prod/QC_ENRICHMENT/20260404/14/55bc3870-48ec-36c7-b279-d6d7dd0f1407/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "SOHİ SPF 50+ Güneş Kremi, özellikle kuru ve hassas cilt tipleri için uygun bir ürün gibi görünüyor. Formülasyonunda kolajen, niacinamide ve hyaluronik asit gibi öne çıkan içerikler bulunuyor. Kolajen, cilt esnekliğini ve yapısını güçlendirirken, niacinamide cilt tonunu eşitlemeye ve ciltteki lekeleri azaltmaya yardımcı oluyor. Hyaluronik asit ise ciltteki nem dengesini koruyor ve cildi nemlendirmeye yardımcı oluyor. Bu ürün, cilt koruması ve nemlendirilmesi için etkili bir çözüm sunuyor ve SPF 50+ ile cildi güneşin zararlı ışınlarından da koruyor."
+    },
+    {
+        "id": 67,
+        "name": "Başarılı Satıcı RESH LAB Daily Watery Sun Cream SPF50+ PA++++ 50ml - Hafif Yapılı Güneş Koruyucu Krem",
+        "brand": "Başarılı Satıcı",
+        "price": 679,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1840/prod/QC_ENRICHMENT/20260317/14/15e61fae-e367-3ecd-929a-3225da302dc7/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "RESH LAB Daily Watery Sun Cream SPF50+ PA++++, özellikle normal ve yağlı cilt tipleri için uygun bir güneş koruyucu kremdir. Formülasyonunda yüksek SPF değeri ve PA++++ ile birlikte su bazlı, hafif ve yağsız bir tekstüre sahip olması dikkat çekmektedir. Ürün, günlük güneş koruması için etkili bir seçim olabilir ve ciltte yağlı bir his bırakmadan koruma sağlar. İçeriğinde genellikle güneş ışınlarına karşı koruma sağlayan aktif bileşenler bulunur ve ciltte oluşabilecek erken yaşlanma belirtilerini önleyici etkileri olabilir.\nYapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 68,
+        "name": "Yetkili Satıcı KOREACO Leke Karşıtı & Cilt Tonu Eşitleyen Aydınlatıcı Cildi Parlatan Ampul",
+        "brand": "Yetkili Satıcı",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1521/product/media/images/prod/QC/20240904/08/7c394d96-737e-3a7b-bb93-28816667f6b1/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yetkili Satıcı KOREACO Leke Karşıtı & Cilt Tonu Eşitleyen Aydınlatıcı Cildi Parlatan Ampul, özellikle leke ve cilt tonu eşitsizliği sorunları olan ciltler için uygun bir ürün gibi görünmektedir. Formülasyonunda muhtemelen niacinamide, vitamin C, hyalüronik asit gibi aydınlatıcı ve nemlendirici özelliklere sahip içerikler bulunabilir. Bu içerikler cilt tonunu eşitlemeye, lekeleri azaltmaya ve cildi nemlendirmeye yardımcı olabilir, böylece daha parlak ve eşit bir cilt görünümü sağlayabilir. Bu ürün, normal, kuru veya karma cilt tipleri için uygun olabilir, ancak çok yağlı ciltler için uygun olmayabilir."
+    },
+    {
+        "id": 69,
+        "name": "Maruderm Maruderm Azelaik Asit Solüsyon %10 Aydınlatıcı Leke Karşıtı Cilt Bakım Serumu 30 ml",
+        "brand": "Maruderm",
+        "price": 299,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1818/prod/QC_ENRICHMENT/20260201/22/1ab76fe5-89d3-3afe-9a46-704fe2f25eef/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Maru.Derm Maruderm Azelaik Asit Solüsyon %10 Aydınlatıcı Leke Karşıtı Cilt Bakım Serumu, genellikle yağlı ve karma cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerik olan %10 azelaik asit, leke karşıtı ve antibakteriyel özelliklere sahiptir. Bu içerik, ciltteki lekelerin azaltılmasına ve sivilce oluşumunun önlenmesine yardımcı olur. Ayrıca, ürünün aydınlatıcı özellikleri cilt tonunun eşitlenmesine katkıda bulunabilir. Dermatolojik etkileri olarak, ciltteki iltihaplanmayı azaltabilir, cilt dokusunu iyileştirebilir ve genel olarak daha parlak ve eşit bir cilt görünümü sağlayabilir."
+    },
+    {
+        "id": 70,
+        "name": "Cosmogenesis Labs C Vitamini Serum 30ml – Aydınlatıcı, Pürüzsüzleştirici, Ince Çizgi Azaltıcı Vegan (%5 VİTAMİN C)",
+        "brand": "Kazan Cosmogenesis",
+        "price": 336,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1644/prod/QC/20250306/15/51ebb404-7906-3da4-ba58-ae1a48aed4d0/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Cosmogenesis Labs C Vitamini Serum, %5 Vitamin C içeriğiyle dikkat çeken bir ürün olup, özellikle normal, karma ve yağlı cilt tiplerine uygun görünmektedir. Formülasyonunda öne çıkan Vitamin C, ciltte aydınlatıcı, pürüzsüzleştirici ve ince çizgi azaltıcı etkileri sayesinde cilt tonunu eşitlemeye ve yaşlanma belirtilerini azaltmaya yardımcı olur. Antioksidan özellikleri sayesinde cildi çevresel streslerden ve serbest radikallerden korumaya yardımcı olan Vitamin C, aynı zamanda ciltte kolajen üretimini teşvik ederek daha sıkı ve daha genç bir görünüm sağlar. Bu ürün, vegan içerikli olmasıyla da dikkat çekerek, hayvan ürünlerine karşı hassas olan ciltler için uygun bir seçenek sunar."
+    },
+    {
+        "id": 71,
+        "name": "Yetkili Satıcı KOREACO Aha & Bha Canlandırıcı & Gözenek Sıkılaştırıcı Ve Nemlendirici (AHA%10-BHA%2) Ampoule",
+        "brand": "Yetkili Satıcı",
+        "price": 284,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1521/product/media/images/prod/QC/20240904/17/b0e217a3-a8af-3111-8b06-5a8a8ac1e789/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yetkili Satıcı KOREACO Aha & Bha Canlandırıcı & Gözenek Sıkılaştırıcı Ve Nemlendirici (AHA%10-BHA%2) Ampoule, özellikle yağlı ve karma cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda %10 AHA (Alfa Hidroksi Asit) ve %2 BHA (Beta Hidroksi Asit) bulunur. AHA, cilt yüzeyini soyarak ölü hücrelerin entferilmesine yardımcı olurken, BHA gözenekleri temizleyerek ciltteki yağ üretimini düzenler. Bu kombinasyon, ciltteki gözenekleri sıkılaştırır, nemlendirir ve canlandırır, aynı zamanda cilt dokusunu yenileyerek daha parlak ve pürüzsüz bir görünüm sağlar. Bu ürün, özellikle siyah nokta ve sivilce oluşumuna eğilimli ciltlerde faydalı olabilir."
+    },
+    {
+        "id": 72,
+        "name": "ANUA Azelaic Acid 10 Hyaluron Redness Soothing Serum - Kızarıklık Karşıtı Azelaik Asit Serum 30ml",
+        "brand": "Fenomen Seçimi",
+        "price": 1549,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1706/prod/QC_PREP/20250704/16/8f79421d-205a-3eff-82b4-7dcb6e1a8436/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Fenomen Seçimi ANUA Azelaik Asit 10 Hyaluron Redness Soothing Serum, özellikle hassas ve kızarıklık eğilimindeki cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda öne çıkan içerikler arasında %10 azelaik asit ve hyaluronik asit bulunmaktadır. Azelaik asit, anti-inflamatuar ve antibakteriyel özellikleriyle ciltteki kızarıklık ve sivilce oluşumunu azaltmaya yardımcı olurken, hyaluronik asit ciltteki nem dengesini korur ve cildi yumuşatmaya yardımcı olur. Bu serum, ciltteki kızarıklık ve iltihaplanmayı azaltarak cildi sakinleştirmeye ve nemlendirmeye yardımcı olarak, özellikle rosacea veSensitive cilt tipleri için faydalı olabilir."
+    },
+    {
+        "id": 73,
+        "name": "Lunova Mini Milk Therapy Serum 75 ML | Yoğun Nem, Bariyer Güçlendirme, SPF ve Makyaj Bazı Serum 🚛",
+        "brand": "Lunova Mini",
+        "price": 585,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1855/prod/QC_ENRICHMENT/20260413/11/0e4eec22-0ec3-3041-9047-0f7c1188d7c9/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Lunova Mini Milk Therapy Serum, özellikle kuru ve duyarlı cilt tipleri için uygun bir ürün olarak görünmektedir. Formülasyonunda hyalüronik asit, niacinamid, vitamin E ve glikolik asit gibi bilinen öne çıkan içerikler bulunmaktadır. Bu içerikler, ciltte nem dengesini sağlamak, cilt bariyerini güçlendirmek, güneş hasarına karşı korumak ve cilt tonunu eşitlemek gibi dermatolojik etkilere sahiptir. Ürün, SPF içermesi nedeniyle günlük güneş koruma amaçlı da kullanılabilmektedir."
+    },
+    {
+        "id": 74,
+        "name": "Yetkili Satıcı Dr.Melaxin Rebornic Teknolojili Kalsiyum | Kırışıklık Karşıtı & Sıkılaştırıcı Yüz & Göz Çevresi Ampülü 30ml",
+        "brand": "Yetkili Satıcı",
+        "price": 1323,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20251230/00/6ab72f07-9972-3ced-9ae6-b3d7d0ddfbcf/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yetkili Satıcı Dr.Melaxin Rebornic Teknolojili Kalsiyum | Kırışıklık Karşıtı & Sıkılaştırıcı Yüz & Göz Çevresi Ampülü, normal ve olgun cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda kalsiyum, hyalüronik asit ve peptitler gibi bilinen öne çıkan içerikler bulunmakta olup, bu içerikler ciltteki nem dengesini sağlayarak kırışıklıkları azaltma, cilt sıkılaştırma ve hücre yenileme gibi dermatolojik etkilere sahiptir. Ürün, ciltte esneklik ve elastikiyeti artırarak daha genç ve canlı bir görünüm sağlama amacını taşımaktadır."
+    },
+    {
+        "id": 75,
+        "name": "Yetkili Satıcı Dr.Melaxin Aydınlatıcı & Leke Karşıtı | Pirinç Özlü Peeling Serum (Peel Shot) 80ml",
+        "brand": "Yetkili Satıcı",
+        "price": 1124,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260104/21/0dba0df0-a43a-3da1-b3cb-5606d681892f/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yetkili Satıcı Dr.Melaxin Aydınlatıcı & Leke Karşıtı | Pirinç Özlü Peeling Serum (Peel Shot) 80ml, normal ve karma cilt tiplerine uygun bir ürün olarak görünmektedir. Formülasyonunda pirinç özü, alfa-hidroksi asitler (AHA) ve beta-hidroksi asitler (BHA) gibi bilinen öne çıkan içerikler bulunmaktadır. Bu içerikler, ciltte aydınlatma, leke karşıtı etki, peeling ve yenileme etkileri sağlamaktadır. Dermatolojik etkileri olarak, cilt dokusunu yenileyerek daha parlak ve eşit bir ton elde etmeye yardımcı olur, lekeleri azaltır ve ciltte pürüzsüzlük sağlar."
+    },
+    {
+        "id": 76,
+        "name": "Ph Lab pHLab Somon PDRN Bounce Ball Serum 🚀",
+        "brand": "Ph Lab",
+        "price": 649,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1857/prod/QC_ENRICHMENT/20260422/16/3c468262-bc2d-3fed-a593-a55e4d680a12/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 77,
+        "name": "Yetkili Satıcı mia klinika Sivilceli Ve Hassas Ciltlere Uygun Azelaik Asit Serumu",
+        "brand": "Yetkili Satıcı",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000320/product/media/images/prod/PIM/20260211/13/034b2fde-0c73-4e4f-8649-89a2b0ea738b/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 78,
+        "name": "Sopure Bright Up Serum-Leke Karşıtı, Aydınlatıcı ve Cilt Tonu Eşitleyici Kompleks Serum 🚀",
+        "brand": "Sopure Bright",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1832/prod/QC_PREP/20260227/12/cfddd8cb-f137-3212-94ba-ecb452c5d407/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 79,
+        "name": "uLOOK Cilt Tonu Eşitleyici Serum 30 ml – Niasinamid - Azelaik Asit, Leke Karşıtı ve Aydınlatıcı Serum",
+        "brand": "Kazan uLOOK",
+        "price": 30,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260416/20/2b150a75-1e2c-3757-913f-477af3795b5d/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 80,
+        "name": "eliamora Papaya Özlü Gözenek Sıkılaştırıcı Peeling Serumu",
+        "brand": "Değerlendirilen 1.",
+        "price": 299,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1680/prod/QC/20250520/20/f028a381-3fda-34e3-ae94-064754174cb3/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 81,
+        "name": "Dr. Galenus Kolajen, C Vitamini, Hyalüronik Asit Ve Koyu Leke Karşıtı Dörtlü Bakım Serum Seti (90 ML)",
+        "brand": "Kazan Dr.",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1125/product/media/images/prod/PIM/20240108/06/4db9a856-1406-4854-9ffa-1fead0ed396d/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 82,
+        "name": "Dermoten Göz Altı , Hyaluronik Asit Gözenek Sıkılaştırıcı ve Kırışıklık Karşıtı Göz Çevresi Serumu 30 ml",
+        "brand": "Değerlendirilen 2.",
+        "price": 607,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1274/product/media/images/prod/SPM/PIM/20240424/14/57fdaa75-57d0-31cd-b30c-350ac5ed1dac/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 83,
+        "name": "Ph Lab pHLab Micro Spicule Retinal PDRN Shot",
+        "brand": "Satan 9.",
+        "price": 809,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1851/prod/QC_PREP/20260407/08/1e817d2a-30db-35bb-a767-5c16059714ce/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 84,
+        "name": "CALLİEL Leke Karşıtı Gözenek Sıkılaştırıcı Glikolik Asit Tonik 2 Ml",
+        "brand": "Satan 4.",
+        "price": 379,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260102/18/520b8e3c-9416-30cd-9198-1f0d5dc0834e/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 85,
+        "name": "La Roche Posay Gözenek Karşıtı Bakım Seti: Effaclar Salisilik Asitli Tonik 2ml & Effaclar Micropeeling Jel 15mlx2",
+        "brand": "La Roche Posay",
+        "price": 200,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1744/product/media/images/prod/PIM/20250917/06/39b4e68a-10f2-4375-bace-628c4b7b4643/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 86,
+        "name": "Kremi Tonik Ped, Yaşlanma Karşıtı, Arındırıcı, Gözenek Sıkılaştırıcı, C Vitamini, Hyaluronik Asit, 60 Adet",
+        "brand": "10 Günün",
+        "price": 359,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1833/prod/QC_ENRICHMENT/20260303/16/57f16753-be41-37d5-a412-abbd13293f89/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 87,
+        "name": "The Ceel Yağlı ve Akneye Eğilimli Ciltler İçin Salisilik Asitli Tonik Niacinamide, Green Tea 2 ML",
+        "brand": "Kazan The",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1744/product/media/images/prod/PIM/20250923/12/3da6a2a6-7b4c-457e-ab81-1032be64b8de/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 88,
+        "name": "Cream Co. Akne Karşıtı Gözenek Sıkılaştırıcı BHA PHA Niacinamide Tonik | Arındırıcı | Salisilik Asit | 2ML",
+        "brand": "Kazan Cream",
+        "price": 335,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000383/product/media/images/prod/PIM/20260331/07/4d46840a-ebd0-4079-973b-b6c85d9568ae/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 89,
+        "name": "Yetkili Satıcı Dr.Melaxin Pirinç Özü & Niasinamid-Seramid İçeren Tonik – Peeling Ve Aydınlatıcı Çift Etkili Bakım (2ML)",
+        "brand": "Yetkili Satıcı",
+        "price": 1297,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260105/11/30f56327-310f-33bd-bb33-98d7363dc7bb/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 90,
+        "name": "byeolee Muto 5 Tohum Özlü Niacinamide Gözenek Sıkılaştırıcı&anti-aging, Panthenol Mist Tonik Sprey 80ml",
+        "brand": "10 Günün",
+        "price": 500,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1634/prod/QC/20250207/15/dcc74393-dad3-399f-be07-0ac403f8b346/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 91,
+        "name": "s'hevec Gözenek Sıkılaştırıcı ve Leke Karşıtı Glikolik Asit 2 ml Vegan Tonik Glyc–Alright",
+        "brand": "Değerlendirilen 3.",
+        "price": 246,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1840/prod/QC_ENRICHMENT/20260319/20/826443eb-9788-3cc3-9ae1-b5e740dab0fa/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 92,
+        "name": "La Roche Posay Yağlı Ciltler İçin Cilt Bakım Seti : Effaclar Yüz Temizleme Jeli 4ml & Sıklaştırıcı Tonik 2ml",
+        "brand": "La Roche Posay",
+        "price": 400,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1776/prod/QC_ENRICHMENT/20251021/08/0055845a-9eee-36a0-9b8e-8d396021a42a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 93,
+        "name": "Harrem Gül Mayası Aydınlatıcı Gözenek Sıkılaştırıcı Ve Arındırıcı Tonik",
+        "brand": "Değerlendirilen 5.",
+        "price": 239,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1606/prod/QC/20241128/12/f2b44e31-5d53-3065-85d4-3c466d0480eb/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 94,
+        "name": "Bibimcos Rice Extract Toner 150ml - Aydınlatıcı & Nemlendirici Pirinç Toniği",
+        "brand": "Fenomen Seçimi",
+        "price": 449,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1781/prod/QC_ENRICHMENT/20251023/12/1c9c2d61-c141-3329-973a-84971b60ebf1/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 95,
+        "name": "Videolu Ürün Sassy Go Arındırıcı Ve Canlandırıcı Aydınlatıcı Super Tonic (ARBUTİN & HYALURONİC ACİD) 150ml",
+        "brand": "Videolu Ürün",
+        "price": 627,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1783/prod/QC_ENRICHMENT/20251103/13/9c27cbee-175f-360a-b9db-228498f8b38a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 96,
+        "name": "LİOCHEA Çilek Özlü Body Scrub Besleyici Arındırıcı Batık Karşıtı Yoğun Nemlendirici El- Vücut Peelingi 3 gr",
+        "brand": "Kazan LİOCHEA",
+        "price": 421,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1858/prod/QC_ENRICHMENT/20260424/00/4967a4f5-395b-36b2-acd6-fc824496059e/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 97,
+        "name": "4. Ürün THE FINE ORGANICS Minyatür Altın Karpuz Özlü Besleyici ve Arındırıcı Batık Karşıtı Vücut Peelingi",
+        "brand": "Favorilenen 4.",
+        "price": 284,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1766/prod/QC_ENRICHMENT/20250930/11/605072e6-b95c-3a7d-866e-e7e2c8377647/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 98,
+        "name": "Başarılı Satıcı NIVEA Arındırıcı Yüz Pirinç Peeling 75ml, Siyah Nokta Gözenek Görünümü, Aloe Vera, Karma Cilt",
+        "brand": "Nivea",
+        "price": 199,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000058/product/media/images/prod/PIM/20260106/07/515e2ed8-b262-48c8-9659-eb890d00cecf/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 99,
+        "name": "Missha Pirinç Özlü, Ölü Derileri Arındıran, Aydınlatıcı,Peeling Etkili Maske Pure Source Pocket Pack (RİCE)",
+        "brand": "Satan 1.",
+        "price": 69,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1654/prod/QC/20250324/21/c6f4918c-4f22-3bc9-a47f-a5dce2fe35cf/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 100,
+        "name": "Yves Rocher Arındıcı Orjinal Boy Saç Seti- Şampuan 3 ml & Saç Kremi 2 ml & Peeling ve Maske 2 ml 🧡",
+        "brand": "Yves Rocher",
+        "price": 1059,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000387/product/media/images/prod/PIM/20260406/07/e0619a0d-df8e-45fb-9ed8-4e42713258e4/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 101,
+        "name": "1. Ürün The Purest Solutions Arındırıcı ve Aydınlatıcı Enzim Peeling Toz Temizleyici 55 gr (%0,6 Azelaic Acid & Malic Acid)",
+        "brand": "The Purest Solutions",
+        "price": 434,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1856/prod/QC_ENRICHMENT/20260413/14/18462933-09e3-39a0-93a9-40e9d3d91885/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 102,
+        "name": "Videolu Ürün Volkan Ates Natural & Beauty Vücut Bakım Seti (Vücut Peeling & Losyonu - Ayak Koku Giderici Sprey & Kremi - Duş Jeli - Roll-On)",
+        "brand": "Videolu Ürün",
+        "price": 5990,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1674/prod/QC/20250508/10/66edfb0b-b980-37dc-b99c-02fc973cef57/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 103,
+        "name": "Yetkili Satıcı Secret of Helen Brazilian Body Scrub I Tropikal Kokulu, Yoğun Nemlendirici,Arındırıcı I Batık Karşıtı Vücut Peelingi",
+        "brand": "Yetkili Satıcı",
+        "price": 2,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1851/prod/QC_ENRICHMENT/20260406/12/c6090f45-8595-3dde-a0ce-141108dfbd1e/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 104,
+        "name": "mia klinika Aydınlatıcı ve Beyazlatıcı Pirinç Peeling 15 ML",
+        "brand": "Kazan mia",
+        "price": 249,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1827/prod/QC_ENRICHMENT/20260219/21/f54b3f15-e987-3c57-92f9-cff23e718eab/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 105,
+        "name": "10. Ürün Maruderm Arındırıcı Meyve Enzim Toz Peeling 60 G (Salisilik Asit 0.5% + Çay Ağacı Yağı 2% + Allantoin 0.5%)",
+        "brand": "Favorilenen 10.",
+        "price": 274,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000032/product/media/images/prod/PIM/20251118/10/2325bb9a-b9a0-4769-95a3-a2ca94dbf78b/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 106,
+        "name": "Genel Markalar Pirinç Özlü Peeling Jel 150 ML.",
+        "brand": "Değerlendirilen 7.",
+        "price": 213,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1005/product/media/images/prod/SPM/PIM/20230926/21/7dc49131-4042-377d-977e-2cf28ffdac92/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 107,
+        "name": "Smoothly Kayısı Peeling 8 G. Epilasyon Sonrası Vücut Peelingi Batık & Çilek Bacak Onarıcı",
+        "brand": "Değerlendirilen 4.",
+        "price": 393,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1658/prod/QC/20250404/00/5d34ddb8-aefd-3662-8a22-92db323eee05/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 108,
+        "name": "mia klinika Arındırıcı ve Aydınlatıcı Enzim Peeling Toz Temizleyici",
+        "brand": "Satan 8.",
+        "price": 369,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000320/product/media/images/prod/PIM/20260211/13/c600187c-e0b7-48cc-a7d9-1f6b6a634370/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 109,
+        "name": "Başarılı Satıcı LET'SCRUB Cold Effect Body Scrub Vücut Peelingi Sıkılaştırıcı Ve Nemlendirici Nem Bombası 280 gr",
+        "brand": "Başarılı Satıcı",
+        "price": 387,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1823/prod/QC_ENRICHMENT/20260205/15/8889d9b4-71d0-3311-943d-675bc1c4bf4a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 110,
+        "name": "The Mimosa Care Hindistan Cevizli Yoğun Nemlendirici,Batık Karşıtı Vücut Peelingi",
+        "brand": "Kazan The",
+        "price": 151,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1828/prod/QC_ENRICHMENT/20260221/15/5bb02ce9-ca36-3e66-9b95-794b8cd3012f/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 111,
+        "name": "Soly Care 3 Katlı Lastikli Burun Telli Cerrahi Beyaz Maske 50'li Bx2820",
+        "brand": "Satan 1.",
+        "price": 3,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1571/prod/QC/20240924/23/e3a53c5c-40f4-3989-ad56-1e27162f8385/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 112,
+        "name": "L'Oreal Paris Revitalift Glassy Skin Cam Cilt Görünümü Etkili Şeffaflaşan Işıltı & Nem Veren Hidrojel Yüz Maskesi",
+        "brand": "L'Oreal",
+        "price": 74,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1829/prod/QC_PREP/20260221/09/cd6e78ab-bfe4-37dd-91c8-44f9daa15d6a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Yüz Temizleme Jeli",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 113,
+        "name": "FRANKLY Pirinç Özü, Peptit ve Kolajen İçeren Gözenek Sıkılaştırıcı Kağıt Maske",
+        "brand": "Satan 4.",
+        "price": 149,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1687/prod/QC_ENRICHMENT/20250603/09/e5076b8d-227b-3079-ba49-c6a3541f076f/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 114,
+        "name": "Missha Pirinç Özlü Aydınlık ve Pürüzsüz Görünüm Sunan Yaprak Maske Airy Fit Sheet Mask (Rice)",
+        "brand": "Değerlendirilen 8.",
+        "price": 69,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1840/prod/QC_ENRICHMENT/20260317/18/70a11d94-5527-39bb-bdfc-c2ffe20def0c/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Güneş Kremi",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 115,
+        "name": "Genel Markalar Siyah Telli 3 Katlı Tam Ultrasonik Cerrahi Maske 50 Adet",
+        "brand": "Satan 2.",
+        "price": 3,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1811/prod/QC_ENRICHMENT/20260109/12/ce5f382d-893d-30af-84b4-540d595c1043/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 116,
+        "name": "Goodal Yeşil Mandalina Özlü, Aydınlatıcı Göz Altı Maskesi GOODAL Green Tangerine Vita C Eye Gel Patch α",
+        "brand": "Satan 1.",
+        "price": 75,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000384/product/media/images/prod/PIM/20260402/15/88738e1e-f64d-421c-8c75-96ddf8db5dd2/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 117,
+        "name": "Medizer Qzer Beyaz 5 Katlı Ventilli Ffp2 Nr N95 Maske 10 Adet",
+        "brand": "Satan 9.",
+        "price": 5,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty729/product/media/images/20230213/14/280211044/461254954/1/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 118,
+        "name": "Başarılı Satıcı Cerum Yüzde Eriyen Kolajen Maskesi | Kolajen - Hyaluronik Asit - Probiyotik | Canlandırıcı | 1 ADET",
+        "brand": "Başarılı Satıcı",
+        "price": 583,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1859/prod/QC_ENRICHMENT/20260424/18/344a134a-8d4e-35e7-92e7-95c179119894/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 119,
+        "name": "COSMED Siyah Nokta Karşıtı Salisilik Asit ve Sülfür içerikli Kil Maskesi/SALICYLIC SULFUR MASK 75ML",
+        "brand": "Cosmed",
+        "price": 749,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1605/prod/QC/20241126/10/45bd3507-ba72-3fba-88b6-3bde60a355da/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 120,
+        "name": "Clorea Kömür Mineralli Ölü Deniz Kil Maskesi Kolajen Siyah Nokta Ölü Deri-Toksin Karşıtı Gözenek Sıklaştrcı",
+        "brand": "Kazan Clorea",
+        "price": 332,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1851/prod/QC_ENRICHMENT/20260405/11/20b4e02f-9898-36a1-8149-a600c7b2db36/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 121,
+        "name": "KORELYA Soyulabilir Salyangoz Maskesi - Peelable Snail Mask 50 ml",
+        "brand": "Değerlendirilen 6.",
+        "price": 228,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1738/prod/QC_ENRICHMENT/20250829/15/52b9aac2-d817-335b-b9fc-07c70619037a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 122,
+        "name": "MATSU Deep Hydrating Nem Maskesi 350 ml | Kuru Saçlar & Anti-Frizz",
+        "brand": "Satan 9.",
+        "price": 422,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1823/prod/QC_ENRICHMENT/20260208/22/26d915c1-5d59-35a7-900f-b4abf963c3ed/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 123,
+        "name": "1. Ürün Kiperin %1 Saf Ve Doğal Yüksek Biyoaktif Çift Hidrolize Kolajen Peptitler içeren Diyet Takviyesi(50günlük)",
+        "brand": "Favorilenen 1.",
+        "price": 100,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1861/prod/QC_ENRICHMENT/20260427/20/72310475-d7e0-3f56-b802-058c12363483/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 124,
+        "name": "JEONJU Pirinç Mayası Beyazlatıcı Aydınlatıcı Leke Karşıtı Nemlendirici Tonik",
+        "brand": "Satan 1.",
+        "price": 299,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1796/prod/QC_ENRICHMENT/20251128/01/b7fe34fe-5e44-393b-b36c-94f39f646d27/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 125,
+        "name": "Maruderm Glikolik Asit %5 Gözenek Arındırıcı ve Cilt Tonu Eşitleyici Kil Maskesi 1 ML | Vegan",
+        "brand": "Kazan Maru.Derm",
+        "price": 5,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1820/prod/QC_PREP/20260202/19/66e87e71-7375-3c3d-a92a-cbd9b904a840/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 126,
+        "name": "Yetkili Satıcı Dr.Melaxin Leke Karşıtı & Aydınlatıcı Yüz Maskesi – Astaxanthin İçerikli 1 Adet",
+        "brand": "Yetkili Satıcı",
+        "price": 149,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1804/prod/QC_ENRICHMENT/20251227/00/4ad25599-6a38-3456-93b6-b7a34149df8c/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 127,
+        "name": "2. Ürün Baga Kırmızı Kil Maskesi",
+        "brand": "Favorilenen 2.",
+        "price": 389,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1614/prod/QC/20241222/19/698e4b86-8199-38da-9996-5778dced5a60/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 128,
+        "name": "Missha İnci Özlü Aydınlatıcı & Nemlendirici Uyku Maskesi Pure Source Pocket Pack (PEARL) 10ml",
+        "brand": "Fenomen Seçimi",
+        "price": 69,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1670/prod/QC/20250424/14/d286196a-b6ee-38bb-90e0-ab7321af8ede/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 129,
+        "name": "10. Ürün Maruderm Kil Maskesi | Salisilik Asit + Çay Ağacı Yağı Kil Maskesi 1 ML | Siyah Nokta / Gözenek | Vegan",
+        "brand": "Favorilenen 10.",
+        "price": 275,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000033/product/media/images/prod/PIM/20251114/14/c2661c7b-08d0-421c-afeb-d1b0b24e201a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 130,
+        "name": "Sinoz Avokado Bomb Göz Çevresi Bakım Kremi - Nemlendirici Canlandırıcı Kırışıklık Karşıtı 15 ml",
+        "brand": "Sinoz",
+        "price": 479,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000033/product/media/images/prod/PIM/20251110/08/12601cbf-c6a6-420c-b1ff-40ee6064bc2a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 131,
+        "name": "3. Ürün Clasy Care Face Up Skin Göz Altı Kremi, Göz Altı Morlukları Ve Göz Altı Nemlendirici 40ml",
+        "brand": "Favorilenen 3.",
+        "price": 349,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1616/prod/QC/20241223/17/35569cbb-5920-313b-805f-9913924f0c41/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 132,
+        "name": "Kremi Dudak Bakım Parlatıcı Lip Balm Peach, Pembe Nude, Nemlendirici, Peptit, Seramid, E Vitamini 13ml",
+        "brand": "Satan 1.",
+        "price": 230,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1737/prod/QC_PREP/20250827/09/32db6ac0-2b80-3e5b-9945-2c78939ead82/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 133,
+        "name": "VULLY 12 Aktif içerikli Hacim Veren- Dolgunlaştırıcı - Güçlendirici ve Uzatıcı Kaş ve Kirpik Serumu 5Ml",
+        "brand": "Satan 2.",
+        "price": 398,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260412/18/5ef85ac3-9f81-3e14-945c-c7103ca1b119/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 134,
+        "name": "2. Ürün Cosmogenesis Labs Kaş Kirpik Güçlendirici Serum 3ml – Su Bazlı Besleyici Dolgunlaştırıcı Vegan (%1 BİOTİN- %1 PEPTİT)",
+        "brand": "Favorilenen 2.",
+        "price": 339,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1834/prod/QC_ENRICHMENT/20260306/23/fcecac72-7643-39dd-907a-4d32321a5a32/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 135,
+        "name": "Bioxcin Kaş Kirpik Serumu - Kolajen Hyaluronik Asit Hint Yağı Keratin Peptidleri B5 Biocomplex B11",
+        "brand": "Satan 3.",
+        "price": 350,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000315/product/media/images/prod/PIM/20260227/06/81f69900-6481-434f-8ccf-b35b43b873a8/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 136,
+        "name": "Dermotik Seyrek Kaş Bakım Seti | Dermaroller ve Kaş Serumu Dolgunlaştırıcı Bakım Serumu 6.5ml",
+        "brand": "Kazan Dermotik",
+        "price": 379,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1819/prod/QC_PREP/20260129/16/9154e3f5-b6bb-38f6-ad09-a62c6721d3fb/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 137,
+        "name": "Heraflora Caffeine Routine Göz Altı Aydınlatıcı, Morluk ve Torbalanma Karşıtı 30'lu Göz Maskesi",
+        "brand": "10 Günün",
+        "price": 692,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1847/prod/QC_ENRICHMENT/20260328/13/23100a8a-7e7f-3de2-94ab-6765ce7686fe/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 138,
+        "name": "Yetkili Satıcı GLOWY Kaş Kirpik Bakım Serumu Besleyici Güçlendirici Günlük Bakım 4.5ml",
+        "brand": "Yetkili Satıcı",
+        "price": 399,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260108/14/e8853591-a595-3691-a242-868128c9c194/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 139,
+        "name": "Ashley Joy Keratin Ve Biotin Içeren Besleyici Uzatıcı Doğal Bakım Kaş Kirpik Serumu 6 ml",
+        "brand": "Satan 6.",
+        "price": 449,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1622/prod/QC/20250109/05/f59ca54d-18a3-3a95-bba7-fb991af33ddb/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 140,
+        "name": "ELENSILIA %80 Fransız Kolajeni Ve Haloxyl Içeren Kırışıklık Karşıtı Göz Kremi 20gr",
+        "brand": "Satan 7.",
+        "price": 683,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1766/prod/QC_ENRICHMENT/20251002/09/4758c55d-ff50-34fb-a4af-64ba72fff091/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 141,
+        "name": "VOOP Göz Altı Torbalanma Morluk ve Koyu Halka Karşıtı Aydınlatıcı Kafein Göz Altı Serumu 30ml",
+        "brand": "Değerlendirilen 7.",
+        "price": 449,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000378/product/media/images/prod/PIM/20260324/05/28d653cc-27b6-4b01-80d1-68a1c04474ca/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 142,
+        "name": "Mary & May Tranexamic Acid+glutathion Koyu Halka Karşıtı Aydınlatıcı Göz Çevresi Kremi 12 Gr",
+        "brand": "Değerlendirilen 2.",
+        "price": 489,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1829/prod/QC_ENRICHMENT/20260220/17/35bb21d2-0abd-350a-8c2d-750bd4c417a3/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Nemlendirici",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 143,
+        "name": "2. Ürün Deep Passion Göz Altı Aydınlatıcı, Sıkılaştırıcı,onarıcı Altın Tozu(gold ) Ve Kalojen Maskesi 60 Adet(30 ÇİFT)",
+        "brand": "Favorilenen 2.",
+        "price": 199,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1665/prod/QC/20250421/11/bd04d5f1-4077-30c9-b23c-3522286a4e23/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 144,
+        "name": "4. Ürün mrs.lash Kaş & Kirpik Su Bazlı Besleyici ve Uzatıcı Güçlendiren Bakım Serumu 8ml Özel Formül",
+        "brand": "Favorilenen 4.",
+        "price": 324,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1854/prod/QC_ENRICHMENT/20260416/14/6c0dea05-f3ab-3a1e-8467-82368bd1817a/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 145,
+        "name": "Arifoğlu Kaş Kirpik Bakım Yağı 20 ml Organik Argan Yağlı & Doğal E Vitaminli",
+        "brand": "Değerlendirilen 6.",
+        "price": 245,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1000328/product/media/images/prod/PIM/20260209/11/84a00419-5a00-4f94-be11-cdd534c62aad/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Kozmetik",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    },
+    {
+        "id": 146,
+        "name": "6. Ürün Long4lashes Fx5 Kirpik Uzatıcı Serum",
+        "brand": "Favorilenen 6.",
+        "price": 200,
+        "image_url": "https://cdn.dsmcdn.com/mnresize/400/-/ty1647/prod/QC/20250312/23/88c888c8-c1a0-33cb-90e6-b754ec308c43/1_org_zoom.jpg",
+        "product_url": "",
+        "category": "Serum",
+        "user_insights": "Yapay zeka analizi şu an yapılamadı."
+    }
+]

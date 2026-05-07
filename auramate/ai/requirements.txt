@@ -1,0 +1,9 @@
+# AI/NLP Servisleri
+chromadb==0.4.15
+langchain==0.0.335
+spacy==3.7.2
+sentence-transformers==2.2.2
+groq==0.4.2
+openai>=1.0.0
+playwright==1.40.0
+python-dotenv==1.0.0
